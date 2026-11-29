@@ -1,118 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/NVIDIA/OpenShell",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://github.com/t8y2/dbx",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://github.com/VectifyAI/PageIndex",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35799",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35833",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35868",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35869",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35873",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35874",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35875",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35890",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35897",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35924",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35953",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.36043",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.36052",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.36056",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.36057",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35790",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35792",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35793",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35795",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://arxiv.org/abs/2609.35797",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/v4.1.22",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.0.88",
-      "date": "2026-09-30"
-    },
-    {
-      "url": "https://pypi.org/project/friday-memory/1.5.1/",
-      "date": "2026-09-30"
-    },
-    {
       "url": "https://huggingface.co/SupersonicLabs/Julia-1",
       "date": "2026-10-01"
     },
@@ -4747,6 +4635,38 @@
     {
       "url": "https://pypi.org/project/dotcode-sdk/0.3.0/",
       "date": "2026-11-28"
+    },
+    {
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/tf-nightly/2.23.0.dev20261129/",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/gamai-guard/1.5.0/",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/grantstamp/0.4.5/",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/dawnfix/0.5.9/",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/mcporch/1.1.1/",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/nextcloud-mcp-server/0.227.2/",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://pypi.org/project/kci-vec/0.2.23/",
+      "date": "2026-11-29"
     }
   ]
 }
