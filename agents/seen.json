@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://huggingface.co/SupersonicLabs/Julia-1",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/fastino/GLiNER2.5-Decide",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/PSRben/VisionHOPE",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/orcarouter/OrcaSAQ-2-27B",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v1.18.34",
-      "date": "2026-10-01"
-    },
-    {
       "url": "https://huggingface.co/Cloudflare/clef",
       "date": "2026-10-02"
     },
@@ -4667,6 +4635,22 @@
     {
       "url": "https://pypi.org/project/kci-vec/0.2.23/",
       "date": "2026-11-29"
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://pypi.org/project/llmswitch-sdk/0.1.8/",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://pypi.org/project/abintegro/0.1.2/",
+      "date": "2026-11-30"
     }
   ]
 }
