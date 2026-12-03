@@ -1,58 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/antirez/ds4",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://huggingface.co/Venastine-Research/Xing4.0-29B-A4B-GGUF",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.288",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.289",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.53.0",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/chimeraforge/0.47.0/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/turbo-dllm/0.1.6/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/loci-rag/0.6.3/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/smartmemory-core/1.5.21/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/sandhi-gateway/0.11.0/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/membase-ai/0.2.1/",
-      "date": "2026-10-04"
-    },
-    {
-      "url": "https://pypi.org/project/authyouragent/0.3.23/",
-      "date": "2026-10-04"
-    },
-    {
       "url": "https://huggingface.co/autotrust/JEV-27B-VL",
       "date": "2026-10-05"
     },
@@ -4547,6 +4495,94 @@
     {
       "url": "https://pypi.org/project/tharavu-labs/0.5.0/",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02466",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02673",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02814",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02821",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02832",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02865",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02867",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02922",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02935",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02983",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02990",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02997",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03002",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03006",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://pypi.org/project/pykyber/2.1.0/",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://pypi.org/project/luxor-ai/1.9.0/",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://pypi.org/project/fibernet/4.71.0/",
+      "date": "2026-12-03"
     }
   ]
 }
