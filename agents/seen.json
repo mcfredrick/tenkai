@@ -1,114 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://huggingface.co/autotrust/JEV-27B-VL",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://huggingface.co/FermionResearch/Phonon-2",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://huggingface.co/Infatoshi/GLM-5.3-UNCENSORED-EXL3-3.0bpw",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://huggingface.co/autotrust/GEV-26B-Decide",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02260",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02300",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02330",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02331",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02351",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02372",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02395",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02405",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02478",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02480",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02248",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02251",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02252",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02255",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02256",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02268",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.02283",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.0.90",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://pypi.org/project/stepscribe-cad/0.1.1/",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://pypi.org/project/sampledisco/0.4.0/",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://pypi.org/project/clawmetry/0.12.911/",
-      "date": "2026-10-05"
-    },
-    {
-      "url": "https://pypi.org/project/llm-spendguard/0.12.7/",
-      "date": "2026-10-05"
-    },
-    {
       "url": "https://github.com/deepseek-ai/DeepGEMM",
       "date": "2026-10-06"
     },
@@ -4583,6 +4475,70 @@
     {
       "url": "https://pypi.org/project/fibernet/4.71.0/",
       "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/thesysdev/openui",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Infisical/infisical",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04464",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04470",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04538",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04571",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04583",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04590",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04598",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04639",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04688",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://pypi.org/project/tensorferry/0.2.0/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://pypi.org/project/hol-guard/3.62.0a54/",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://pypi.org/project/liberty-next/7.0.110/",
+      "date": "2026-12-04"
     }
   ]
 }
