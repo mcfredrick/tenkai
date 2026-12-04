@@ -1,4 +1,46 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tenkai</title><link>https://tenkai.blog/</link><description>Recent content on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 3, 2026</title><link>https://tenkai.blog/posts/2026-12-03/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-03/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tenkai</title><link>https://tenkai.blog/</link><description>Recent content on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 4, 2026</title><link>https://tenkai.blog/posts/2026-12-04/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-04/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next" target="_blank" rel="noopener noreferrer">alesha-pro/Looped-Qwen3.8-Flash-Next&lt;/a>
+&lt;/strong> — Community fine-tune poking at looped/recurrent-depth behavior on top of Qwen3.8 Flash Next. 🤖 If you care about recurrent-depth inference, MoE routing, speculative decoding, or GGUF/vLLM/CUDA packaging, it’s worth a look; if you just need a reliable chatbot, skip.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/tensorferry/0.2.0/" target="_blank" rel="noopener noreferrer">tensorferry 0.2.0&lt;/a>
+&lt;/strong> — Adds streaming checkpoint loading for NumPy, JAX, and PyTorch. Relevant if restore latency or memory spikes are eating your training pipeline; less so if your checkpoints are tiny.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui&lt;/a>
+&lt;/strong> — An open standard for generative UI, aiming to give model-produced interfaces a shared contract. Useful if you’re tired of every LLM app inventing its own JSON-to-component layer; otherwise it’s a spec to watch until a runtime makes it real.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/hol-guard/3.62.0a54/" target="_blank" rel="noopener noreferrer">hol-guard 3.62.0a54&lt;/a>
+&lt;/strong> — Alpha release adds runtime protection and antivirus hooks for AI agents, tools, MCP servers, plugins, skills, and package installs. It’s an agent-runtime security layer, not a general sandbox, so check the support matrix before trusting it near production.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/liberty-next/7.0.110/" target="_blank" rel="noopener noreferrer">liberty-next 7.0.110&lt;/a>
+&lt;/strong> — Updates a connector-driven low-code framework with SQL/API connectors, a React admin UI, an AI tool-use assistant, and dependency-aware packaging. Could fit teams bundling internal admin tools with connector-backed assistants, assuming you enjoy that particular stack.&lt;/li>
+&lt;/ul>
+&lt;h2 id="research-worth-reading">Research Worth Reading&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.04688" target="_blank" rel="noopener noreferrer">Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents&lt;/a>
+&lt;/strong> — Coding agents implement paper algorithms inside an existing shared framework instead of generating yet another standalone repo. 📄 If you’re tired of research code that works once and dies on the next import, this is the right kind of annoying.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.04464" target="_blank" rel="noopener noreferrer">ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments&lt;/a>
+&lt;/strong> — Benchmarks LLM agents as coworkers in org-like settings: obligations, reprioritization, coordination, deadlines. If you’re building workplace agents, this asks the awkward questions that demos usually skip.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.04470" target="_blank" rel="noopener noreferrer">TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises&lt;/a>
+&lt;/strong> — Compares prompt-based tool bans with silently hiding tools, tracking over-refusal and unsupported promises. Handy if you need agent guardrails without turning every task into a compliance lecture.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.04571" target="_blank" rel="noopener noreferrer">TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents&lt;/a>
+&lt;/strong> — Training-free failure-risk estimation for tool-using agent trajectories by fusing repeated rollouts. 🔥 This is the useful kind of uncertainty: did the run actually satisfy the request, or did it confidently wander off?&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.04590" target="_blank" rel="noopener noreferrer">Which Read Supplied That Reply? Auditing Shared and Cached MCP Work&lt;/a>
+&lt;/strong> — Separates the initiating request, the call that did the work, and the requests that received the cached or coalesced result. For anyone auditing shared MCP state where “the cache said so” is not an acceptable postmortem.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.04598" target="_blank" rel="noopener noreferrer">AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks&lt;/a>
+&lt;/strong> — Benchmarks realtime voice agents on scheduling, ordering, event planning, corrections, and tool use. Voice agents fail fast when state tracking slips, and this pokes directly at that.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">Infisical/infisical&lt;/a>
+&lt;/strong> — Open-source secret management for credentials, certificates, access policies, and AI agent access. 🛠️ If your production secrets currently live in a Slack emoji, this is an upgrade.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener noreferrer">Claude Code v2.1.336&lt;/a>
+&lt;/strong> — Adds organization-managed hooks and status line settings, plus custom base URLs for Bedrock, Mantle, Google Cloud Agent Platform, and Microsoft Foundry connections. Useful if enterprise teams need control without pretending every model endpoint is identical.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>The practical takeaway from today’s agent papers is that you probably need three guardrails, not more prompts. Pair &lt;a href="https://arxiv.org/abs/2612.04571" target="_blank" rel="noopener noreferrer">TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents&lt;/a>
+ with &lt;a href="https://arxiv.org/abs/2612.04470" target="_blank" rel="noopener noreferrer">TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises&lt;/a>
+ and &lt;a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">Infisical/infisical&lt;/a>
+. Use TagOut-style tool restrictions to decide which capabilities an agent can even attempt, then use Infisical to keep its credentials out of notebooks, environment files, and whatever Slack emoji you were considering. Finally, wire TURF’s repeated-rollout risk estimate into your workflow so low-confidence tool trajectories get a second pass or a human tap-in instead of being promoted to prod. This gives you a boring but defensible runtime: constrained tools, explicit secret boundaries, and failure-risk checks that look at outcomes rather than vibes. It also makes incident reviews less likely to devolve into a debate over whose prompt was sincerer. If your agents touch MCP servers or internal APIs, log the initiating request and the tool call separately before someone asks why the cached result “did the work.” That turns the paper’s cached-call distinction into something an on-call engineer can actually inspect without wading through three agent histories.&lt;/p></description></item><item><title>Tenkai Daily — December 3, 2026</title><link>https://tenkai.blog/posts/2026-12-03/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-03/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener noreferrer">Amazon-FMR/Ergo&lt;/a>
 &lt;/strong> — Mixture-of-Experts text-gen tuned for coding and chat, in transformers/safetensors with a bf16 base plus 8-bit and mxfp4 variants. The quantized checkpoints are the interesting part: it drops onto hosted endpoints and local stacks without a conversion project. 🤖&lt;/li>
