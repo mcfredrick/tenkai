@@ -1,34 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/deepseek-ai/DeepGEMM",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://pypi.org/project/dspm-memory/0.1.9/",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://pypi.org/project/tokenmizer/0.6.0/",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://pypi.org/project/airo-spatial-algebra/2026.10.0/",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://pypi.org/project/quarry-db/1.5.3/",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://pypi.org/project/hugpy-agent/0.1.109/",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://pypi.org/project/airo-robots/2026.10.0/",
-      "date": "2026-10-06"
-    },
-    {
       "url": "https://github.com/manaflow-ai/cmux",
       "date": "2026-10-07"
     },
@@ -4539,6 +4511,58 @@
     {
       "url": "https://pypi.org/project/liberty-next/7.0.110/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/jundot/omlx",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/unslothai/unsloth",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/Niko1221/Strata",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.34.0.dev20261205/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://pypi.org/project/contextos-client/0.1.0a26/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://pypi.org/project/agent-framework-lib/0.8.25/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://pypi.org/project/aihub-code/0.2.32/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://pypi.org/project/grounded-screen/0.1.0/",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://pypi.org/project/vllm-quantpack/0.1.14/",
+      "date": "2026-12-05"
     }
   ]
 }
