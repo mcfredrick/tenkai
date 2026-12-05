@@ -1,4 +1,35 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open-Source on Tenkai</title><link>https://tenkai.blog/tags/open-source/</link><description>Recent content in Open-Source on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 4, 2026</title><link>https://tenkai.blog/posts/2026-12-04/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-04/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open-Source on Tenkai</title><link>https://tenkai.blog/tags/open-source/</link><description>Recent content in Open-Source on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 5, 2026</title><link>https://tenkai.blog/posts/2026-12-05/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-05/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B" target="_blank" rel="noopener noreferrer">openbmb/MiniCPM5-15B-A2.5B&lt;/a>
+&lt;/strong> — 🤖 Open MoE built for long context, tool calling, and edge/on-device use. The 15B total / 2.5B active split makes it worth benchmarking if you care about compact assistant models.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/google/medgemma-2-26B-A4B-it" target="_blank" rel="noopener noreferrer">google/medgemma-2-26B-A4B-it&lt;/a>
+&lt;/strong> — A Gemma-family medical multimodal model with image-text-to-text input and a lot of biomedical references. Useful for domain-specific multimodal adaptation and clinical-assistant prototypes, less so for general chat.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/vllm-quantpack/0.1.14/" target="_blank" rel="noopener noreferrer">vllm-quantpack 0.1.14&lt;/a>
+&lt;/strong> — A vLLM plugin for serving EXL3/ExLlamaV3 Trellis quantized checkpoints without patching vLLM. It also bundles the model-family fixes those formats need, which matters if you’re squeezing quantized inference performance.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/contextos-client/0.1.0a26/" target="_blank" rel="noopener noreferrer">contextos-client 0.1.0a26&lt;/a>
+&lt;/strong> — ContextOS kernel client for governed context, authorization, and durable effects in agent systems. Relevant if your agent runtime needs explicit state, permissions, and execution control instead of vibes.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/grounded-screen/0.1.0/" target="_blank" rel="noopener noreferrer">grounded-screen 0.1.0&lt;/a>
+&lt;/strong> — A tool-output filtering layer that scans screen results for prompt injection before an agent reads them. Includes x402 pay-per-call integration on Base; handy for untrusted tool-output handling.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer">jundot/omlx&lt;/a>
+&lt;/strong> — LLM inference server with continuous batching and SSD caching for Apple Silicon, managed from the macOS menu bar. Niche, but a decent fit if your ML rig is a Mac.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener noreferrer">unslothai/unsloth&lt;/a>
+&lt;/strong> — Local UI for running and training LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX, and friends.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata&lt;/a>
+&lt;/strong> — One-click install for running big models on consumer hardware across Windows, Linux, and Mac. The inference engine claims Intel, AMD, Nvidia, and Apple support, so it’s aiming wide.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5" target="_blank" rel="noopener noreferrer">OpenCode v2.4.5: resilient MCP server connections&lt;/a>
+&lt;/strong> — 🔥 MCP tools stay available when a server connection drops and reconnect on the next call. New sessions can also start from saved tool lists instead of blocking on server startup, which is a small but real reliability win for agent workflows.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>Most local agent setups fail in boring, repeatable ways. &lt;a href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer">omlx&lt;/a>
+ covers the inference half, with continuous batching and SSD caching behind a Mac menu bar icon. Then some browser tool hands a search result to your local model, and a poisoned page writes instructions straight into the next action. &lt;a href="https://pypi.org/project/grounded-screen/0.1.0/" target="_blank" rel="noopener noreferrer">grounded-screen&lt;/a>
+ makes untrusted screen output cheap to put in front of that flow, scanning it for prompt injection before the agent reads it. The stack stops there, because a tool is only as good as its uptime. MCP servers crash, and &lt;a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5" target="_blank" rel="noopener noreferrer">OpenCode v2.4.5&lt;/a>
+ means they stop taking the session down with them: tools reconnect on the next call, and new sessions can start from a saved tool list instead of waiting on a slow server. Before you wire it together, kill an MCP server mid-task and confirm the agent recovers. Afterward, log every grounded-screen verdict next to model calls so you can tell a poisoned prompt apart from a model that&amp;rsquo;s just having an off day.&lt;/p></description></item><item><title>Tenkai Daily — December 4, 2026</title><link>https://tenkai.blog/posts/2026-12-04/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-04/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next" target="_blank" rel="noopener noreferrer">alesha-pro/Looped-Qwen3.8-Flash-Next&lt;/a>
 &lt;/strong> — Community fine-tune poking at looped/recurrent-depth behavior on top of Qwen3.8 Flash Next. 🤖 If you care about recurrent-depth inference, MoE routing, speculative decoding, or GGUF/vLLM/CUDA packaging, it’s worth a look; if you just need a reliable chatbot, skip.&lt;/li>
