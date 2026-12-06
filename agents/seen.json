@@ -1,146 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/manaflow-ai/cmux",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://huggingface.co/google/embeddinggemma-2",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06914",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06917",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06971",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07004",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07026",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06927",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06950",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06861",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06918",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07023",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.07018",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06964",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06923",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06928",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06986",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06883",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06890",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06931",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06936",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06942",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06970",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06974",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.06919",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.292",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.291",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.290",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/v4.1.23",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.0.91",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v1.18.35",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://pypi.org/project/uipath-langchain-client/1.21.1/",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://pypi.org/project/mcp-toolsets-runtime/0.10.5/",
-      "date": "2026-10-07"
-    },
-    {
-      "url": "https://pypi.org/project/safecadence-netrisk/17.0.0a3/",
-      "date": "2026-10-07"
-    },
-    {
       "url": "https://github.com/mvanhorn/last30days-skill",
       "date": "2026-10-08"
     },
@@ -4563,6 +4423,74 @@
     {
       "url": "https://pypi.org/project/vllm-quantpack/0.1.14/",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/ovos-core/3.7.15a1/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/aether-mobile/0.8.1/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/whenthen/0.0.30/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/aisignoff/0.32.0/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/crowdsentinel-mcp-server/0.7.2/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/nmafc/0.2.1/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-grok/2026.12.6.2/",
+      "date": "2026-12-06"
     }
   ]
 }
