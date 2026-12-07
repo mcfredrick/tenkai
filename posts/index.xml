@@ -1,4 +1,44 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Tenkai</title><link>https://tenkai.blog/posts/</link><description>Recent content in Posts on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 6, 2026</title><link>https://tenkai.blog/posts/2026-12-06/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-06/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Tenkai</title><link>https://tenkai.blog/posts/</link><description>Recent content in Posts on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 7, 2026</title><link>https://tenkai.blog/posts/2026-12-07/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-07/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF" target="_blank" rel="noopener noreferrer">orcarouter/Qwen4-35B-A3B-abliterated-GGUF&lt;/a>
+ — A GGUF build of Qwen4-35B-A3B, abliterated (uncensored) for llama.cpp local inference. Targets reasoning, coding, and agentic generation in English and Chinese, and is Apache 2.0 licensed.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">jesdga95/basalt&lt;/a>
+ — A local inference engine optimized for NVIDIA Blackwell GPUs; relevant if you serve models on Blackwell hardware.&lt;/li>
+&lt;li>&lt;a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude&lt;/a>
+ — An open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or CPU-only.&lt;/li>
+&lt;li>&lt;a href="https://news.ycombinator.com/item?id=43506068" target="_blank" rel="noopener noreferrer">Show HN: Cursor IDE now remembers your coding prefs using MCP&lt;/a>
+ — Cursor IDE can now remember your coding preferences via MCP. The discussion has 109 points and 39 comments.&lt;/li>
+&lt;/ul>
+&lt;h2 id="research-worth-reading">Research Worth Reading&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.06323" target="_blank" rel="noopener noreferrer">Why Personalized LLM Agents Fail at Implicit Preference Updates&lt;/a>
+ — Argues that user–assistant alignment is not a static achievement: preference changes usually surface through life events rather than explicit declarations, and agents fail to detect them.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.06327" target="_blank" rel="noopener noreferrer">How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram&lt;/a>
+ — Tests seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer, to find where LLM autonomy over decision analysis actually breaks down.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.06334" target="_blank" rel="noopener noreferrer">SWO: Structured Workflow Optimization for Self-Improving AI Agents&lt;/a>
+ — Addresses the heavy human cost of inspecting agent failures, locating root causes, and re-evaluating workflows; proposes structured workflow optimization to make self-improving agents more reliable.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.06341" target="_blank" rel="noopener noreferrer">OwnPI: Your Own Principal Investigator&lt;/a>
+ — A research agent designed to take a project from end-to-end research across the scientific process, where coordinating the many agent tasks into a sustained workflow remains hard.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.06345" target="_blank" rel="noopener noreferrer">Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages&lt;/a>
+ — Refines process mining precision with Language-Mass Precision (LMP), a quotient-based measure of how much behavior a process model actually supports in an observed event log.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.06351" target="_blank" rel="noopener noreferrer">TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift&lt;/a>
+ — Brings causal inference to open-ended text: an estimator must connect information in individual narratives to target-population effects, and the paper benchmarks agentic causal estimation under covariate and posterior shift.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/jackwener/OpenCLI" target="_blank" rel="noopener noreferrer">jackwener/OpenCLI&lt;/a>
+ — Turns any website into a CLI, and uses your logged-in browser via an AI agent. Handy for driving authenticated sessions and scraping without writing extraction code.&lt;/li>
+&lt;li>&lt;a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener noreferrer">Panniantong/Agent-Reach&lt;/a>
+ — Gives your AI agent eyes across the entire internet: read and search Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu via one CLI, with zero API fees. The repo sits at ~118k stars and ~10.7k forks.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>The local-agent path is now concrete: grab the &lt;a href="https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF" target="_blank" rel="noopener noreferrer">orcarouter/Qwen4-35B-A3B-abliterated-GGUF&lt;/a>
+ for llama.cpp, pair it with &lt;a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude&lt;/a>
+ so models spread across GPU, RAM, and SSD on everyday Macs and PCs, and use &lt;a href="https://github.com/jackwener/OpenCLI" target="_blank" rel="noopener noreferrer">jackwener/OpenCLI&lt;/a>
+ to turn authenticated websites into CLIs. That chain gives you a model, a deployment story, and a way to drive logged-in sessions without writing extraction code. The Qwen build targets reasoning, coding, and agentic generation in English and Chinese, and its ablated status means you should keep permissions and prompts tight. Magnitude matters because it removes the single-GPU requirement and works across Apple Silicon, NVIDIA, AMD, Intel, or CPU-only. OpenCLI matters because agents still need access to the tools you already use. Together they form a practical local-first loop: download a GGUF, spread it over your hardware, wrap the services you need, and let the agent compose them without an API dependency. That is the engineer takeaway: stop renting inference and start wiring your own stack.&lt;/p></description></item><item><title>Tenkai Daily — December 6, 2026</title><link>https://tenkai.blog/posts/2026-12-06/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-06/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen/Qwen4-35B-A3B&lt;/a>
 &lt;/strong> 🤖 — 35B total params, ~3B active, image-text-to-text out of the box, Apache-2.0. The one to actually benchmark before you build on it, since eval-results and endpoints_compatible mean someone already did some of your homework.&lt;/li>
