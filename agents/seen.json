@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.294",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.293",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.0.92",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://pypi.org/project/imervue/1.0.94/",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://pypi.org/project/jaxtari/0.2.0/",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://pypi.org/project/design-graph/2.1.0/",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://pypi.org/project/kitaru-pydantic-ai/0.3.1/",
-      "date": "2026-10-08"
-    },
-    {
       "url": "https://github.com/alibaba/open-code-review",
       "date": "2026-10-09"
     },
@@ -4491,6 +4459,134 @@
     {
       "url": "https://pypi.org/project/mcp-grok/2026.12.6.2/",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/jesdga95/basalt",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/magnitudedev/magnitude",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/jackwener/OpenCLI",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06323",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06327",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06334",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06341",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06345",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06351",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06375",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06379",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06384",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06385",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06387",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06435",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06477",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06494",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=43506068",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/continuedev/continue/releases/tag/v2.1.0-vscode",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/fair-py-ops/0.3.40/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/nomos-cli/4.43.0/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/tephro/0.2.0/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/codecraftai-sysman-windows/1.6.0/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/text2tashkeel/5.2.0a1/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/codecraftai-sysman-uefi/1.5.0/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/codecraftai-sysman-macos/1.7.0/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://pypi.org/project/codecraftai-sysman-linux-ubuntu/1.6.0/",
+      "date": "2026-12-07"
     }
   ]
 }
