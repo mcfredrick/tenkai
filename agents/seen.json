@@ -1,122 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/alibaba/open-code-review",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://github.com/BerriAI/litellm",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://github.com/Robbyant/lingbot-map",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://huggingface.co/jialinyyzz/humanizer",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://huggingface.co/autotrust/GLM5.3-Flash-E224-DGX-Spark",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://huggingface.co/canberkkkkkk/ema-lightning",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://huggingface.co/Cactus-Compute/whistle",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://huggingface.co/LiquidAI/d1-3B",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://huggingface.co/unsloth/embeddinggemma-2-GGUF",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10541",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10549",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10590",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10611",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10629",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10786",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10833",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10857",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10942",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10954",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.11005",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.11007",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10552",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10571",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.295",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.54.0",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://pypi.org/project/omnismart-personas/0.1.6/",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://pypi.org/project/intelai/0.1.8/",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://pypi.org/project/exllamav3/1.6.0/",
-      "date": "2026-10-09"
-    },
-    {
       "url": "https://github.com/lyogavin/airllm",
       "date": "2026-10-11"
     },
@@ -4587,6 +4471,114 @@
     {
       "url": "https://pypi.org/project/codecraftai-sysman-linux-ubuntu/1.6.0/",
       "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08000",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08167",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08248",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08272",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08325",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08326",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08335",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08358",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08513",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08544",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08550",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/jcodemunch-mcp/1.108.534/",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/stateweave-sdk/0.6.11/",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/mipiti-mcp/0.121.0/",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.34.0.dev20261208/",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/insetu/0.48.0/",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/haybale-agents/0.0.10/",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/remove-ai-watermarks/0.84.0/",
+      "date": "2026-12-08"
     }
   ]
 }
