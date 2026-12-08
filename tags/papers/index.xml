@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Papers on Tenkai</title><link>https://tenkai.blog/tags/papers/</link><description>Recent content in Papers on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/papers/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 7, 2026</title><link>https://tenkai.blog/posts/2026-12-07/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-07/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Papers on Tenkai</title><link>https://tenkai.blog/tags/papers/</link><description>Recent content in Papers on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/papers/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 8, 2026</title><link>https://tenkai.blog/posts/2026-12-08/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-08/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;strong>&lt;a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0" target="_blank" rel="noopener noreferrer">CohereLabs/cohere-transcribe-2.0&lt;/a>
+&lt;/strong> — Cohere&amp;rsquo;s latest ASR model with multilingual support (40+ languages) and word-level timestamps. If you need forced alignment or transcription without building the pipeline yourself, this lands on the HF ASR leaderboard.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>&lt;a href="https://huggingface.co/GensPI/Vidu-S3" target="_blank" rel="noopener noreferrer">GensPI/Vidu-S3&lt;/a>
+&lt;/strong> — Video generation model handling image-to-video, video-to-video, and audio-to-video with real-time capabilities. From the Vidu family (arxiv:2612.05429), so expect the same quality-compute tradeoffs that come with high-res video generation.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>&lt;a href="https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED" target="_blank" rel="noopener noreferrer">OBLITERATUS/Qwen4-35B-A3B-OBLITERATED&lt;/a>
+&lt;/strong> — MoE Qwen4 model tagged &amp;ldquo;obliterated,&amp;rdquo; meaning uncensored/red-teamed. Base is Qwen/Qwen4-35B-A3B. Good if you want MoE reasoning without corporate guardrails, but don&amp;rsquo;t expect official support.&lt;/p></description></item><item><title>Tenkai Daily — December 7, 2026</title><link>https://tenkai.blog/posts/2026-12-07/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-07/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;a href="https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF" target="_blank" rel="noopener noreferrer">orcarouter/Qwen4-35B-A3B-abliterated-GGUF&lt;/a>
  — A GGUF build of Qwen4-35B-A3B, abliterated (uncensored) for llama.cpp local inference. Targets reasoning, coding, and agentic generation in English and Chinese, and is Apache 2.0 licensed.&lt;/li>
