@@ -4579,6 +4579,150 @@
     {
       "url": "https://pypi.org/project/remove-ai-watermarks/0.84.0/",
       "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/langbot-app/LangBot",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11759",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11766",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11771",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11820",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11826",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11856",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11870",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.19308",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02142",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09038",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09719",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11738",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11742",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.12174",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.18258",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.14973",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.06934",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.20167",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/sift-rag/3.0.1/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/spr-sdk/0.5.0/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/zotero-mcp-server/0.18.0/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/parsica-recall/1.0.0b5/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/mindroom/2026.12.339/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.34.0.dev20261209/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/litellm-core/1.113.1/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/proprioceptiveai/0.1.11/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://pypi.org/project/proprioceptive-swarm/0.1.19/",
+      "date": "2026-12-09"
     }
   ]
 }
