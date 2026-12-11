@@ -1,4 +1,43 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dev-Tools on Tenkai</title><link>https://tenkai.blog/tags/dev-tools/</link><description>Recent content in Dev-Tools on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/dev-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 9, 2026</title><link>https://tenkai.blog/posts/2026-12-09/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-09/</guid><description>&lt;p>⏰ &lt;strong>Time-Traveler Dispatch: December 2026 Edition&lt;/strong>&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dev-Tools on Tenkai</title><link>https://tenkai.blog/tags/dev-tools/</link><description>Recent content in Dev-Tools on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/dev-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 11, 2026</title><link>https://tenkai.blog/posts/2026-12-11/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-11/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev" target="_blank" rel="noopener noreferrer">ideogram-ai/Ideogram-4.6-dev&lt;/a>
+ — A dev build of Ideogram&amp;rsquo;s image generation and editing model, available through diffusers pipelines covering text-to-image, image-to-image, and image-editing. Engineers can try it locally via the diffusers integration.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt" target="_blank" rel="noopener noreferrer">jesdga/Qwen4-35B-A3B-Basalt&lt;/a>
+ — A Basalt-named fine-tune of Qwen4-35B-A3B, a 35B-parameter MoE, under Apache 2.0. Useful as a Qwen4 derivative if you want the fine-tuned weights.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener noreferrer">MiniMax-AI/minimax-code&lt;/a>
+ — MiniMax&amp;rsquo;s new project, described as &amp;ldquo;Delivering Intelligence Under Cost and Attention Constraints.&amp;rdquo;&lt;/li>
+&lt;/ul>
+&lt;h2 id="research-worth-reading">Research Worth Reading&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.13798" target="_blank" rel="noopener noreferrer">Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations&lt;/a>
+ — Studies what limits a researcher&amp;rsquo;s understanding of research articles as they arrive in greater volume and larger pieces, some produced and checked by machines, and fits comprehension with conditional bounds and simulations.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.13814" target="_blank" rel="noopener noreferrer">SDGYM Benchmarking generative relational models for synthetic data generation&lt;/a>
+ — SDGYM benchmarks generative relational models (GRMs) across datasets on synthetic data quality and runtime, asking how much better the synthetic data is worth the extra compute.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.13878" target="_blank" rel="noopener noreferrer">Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference&lt;/a>
+ — A runtime that targets resource-constrained MoE inference on lean hardware, where older GPUs have limited support for emerging workloads.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.13894" target="_blank" rel="noopener noreferrer">git-signoff: Bringing Human Accountability Back to Agent-Powered Research&lt;/a>
+ — As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping; the paper aims to restore human accountability.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.13901" target="_blank" rel="noopener noreferrer">ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum&lt;/a>
+ — An approach to efficient LLM inference via adaptive speculative decoding, for LLMs running in the edge-cloud continuum (e.g., smart mobile apps), where existing methods compromise response quality or efficiency.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.13924" target="_blank" rel="noopener noreferrer">PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?&lt;/a>
+ — Introduces the &amp;ldquo;patchless window&amp;rdquo; — the gap between a public code fix and its security advisory — and benchmarks whether coding agents can spot high-severity fixes in it.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/forcedotcom/sf-skills" target="_blank" rel="noopener noreferrer">forcedotcom/sf-skills&lt;/a>
+ — Salesforce&amp;rsquo;s curated collection of agent skills for building applications, optimized for Agentforce Vibes and compatible with all AI tools.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>The common thread across several of today&amp;rsquo;s picks is doing more with less compute while keeping humans accountable and avoiding bespoke optimization work. If you&amp;rsquo;re running open-weight models on constrained hardware, &lt;a href="https://arxiv.org/abs/2612.13878" target="_blank" rel="noopener noreferrer">Myla&lt;/a>
+ gives you a runtime targeting resource-constrained MoE inference on lean GPUs, and the &lt;a href="https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt" target="_blank" rel="noopener noreferrer">Qwen4-35B-A3B Basalt&lt;/a>
+ weights are a permissively licensed (Apache 2.0) fine-tune of a 35B-parameter MoE — so a concrete move is to pair the Basalt weights with Myla and skip multi-GPU inference farms. On the agentic side, &lt;a href="https://arxiv.org/abs/2612.13924" target="_blank" rel="noopener noreferrer">PatchlessBench&lt;/a>
+ shows coding agents miss high-severity fixes in the patchless window between a public fix and its advisory, and &lt;a href="https://arxiv.org/abs/2612.13994" target="_blank" rel="noopener noreferrer">git-signoff&lt;/a>
+ argues human accountability erodes as agents author most code — so treat agent-authored PRs as unverified until a human reviews the security-relevant diff, and &lt;a href="https://github.com/forcedotcom/sf-skills" target="_blank" rel="noopener noreferrer">sf-skills&lt;/a>
+ can supply the agent-building skill set while you enforce that review gate. The cost angle also shows up in &lt;a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener noreferrer">minimax-code&lt;/a>
+, which frames intelligence delivery around cost constraints, reinforcing the case for running lean, fine-tuned models rather than chasing bigger ones.&lt;/p></description></item><item><title>Tenkai Daily — December 9, 2026</title><link>https://tenkai.blog/posts/2026-12-09/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-09/</guid><description>&lt;p>⏰ &lt;strong>Time-Traveler Dispatch: December 2026 Edition&lt;/strong>&lt;/p>
 &lt;hr>
 &lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;p>&lt;strong>&lt;a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B" target="_blank" rel="noopener noreferrer">Nanbeige/Nanbeige4.3-3B&lt;/a>
