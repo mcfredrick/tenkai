@@ -1,94 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/rtk-ai/rtk",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://huggingface.co/autotrust/JEV-35B",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://huggingface.co/baidu/Unlimited-OCR",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12822",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12545",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12570",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12580",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12582",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12602",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12617",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12707",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12742",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.12757",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.0",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/v4.1.24",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.0.93",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://pypi.org/project/orange3-deepseek-constructor/0.0.1/",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://pypi.org/project/ezpiizi/0.1.0/",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://pypi.org/project/trustgraph-embeddings-hf/2.9.12/",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://pypi.org/project/janction-render/0.4.90/",
-      "date": "2026-10-13"
-    },
-    {
       "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
       "date": "2026-10-14"
     },
@@ -4611,6 +4523,174 @@
     {
       "url": "https://pypi.org/project/dinkster-inference/0.1.19.dev6362/",
       "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/morluto/rea",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/stablyai/orca",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/paperclipai/paperclip",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15625",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15631",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15677",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15697",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15820",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15841",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15861",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15896",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15898",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15908",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15929",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15956",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15968",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15994",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15603",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15610",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15628",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15632",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15723",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/lgtmaybe/3.1.7/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/mnemos-continuity/0.8.0/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/gem-dota/0.18.1/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/mocc/0.6.0/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/bugbug/0.0.670/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/magoo-pr/0.19.0/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/comitia/0.6.0/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.35.0.dev20261212/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/aisquare-cli/0.10.4/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://pypi.org/project/lodestar-sdk/0.3.3/",
+      "date": "2026-12-12"
     }
   ]
 }
