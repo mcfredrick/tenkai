@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on Tenkai</title><link>https://tenkai.blog/tags/releases/</link><description>Recent content in Releases on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 12, 2026</title><link>https://tenkai.blog/posts/2026-12-12/</link><pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-12/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on Tenkai</title><link>https://tenkai.blog/tags/releases/</link><description>Recent content in Releases on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 13, 2026</title><link>https://tenkai.blog/posts/2026-12-13/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-13/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener noreferrer">ACE-Music/ACE-Music-V1-Flash&lt;/a>
+&lt;/strong> — A text-to-music model (base: Qwen3.5-2B) with a looped-transformer architecture; generates songs in en, zh, ja, ko, es, pt, fr, de, ru, and more.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">ukisai/Swift-Qwen4-35B-A3B&lt;/a>
+&lt;/strong> — A Qwen4 MoE image-text-to-text model with reasoning and efficient-thinking support; Apache-2.0 and endpoints-compatible, so it drops into an existing serving stack.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/google/magenta-realtime-3" target="_blank" rel="noopener noreferrer">google/magenta-realtime-3&lt;/a>
+&lt;/strong> — Google&amp;rsquo;s magenta-realtime-3, a TFLite text-to-audio and audio-to-audio model; CC BY 4.0 and aimed at on-device audio generation.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base" target="_blank" rel="noopener noreferrer">thinkingmachines/Inkling-2-Mini-Base&lt;/a>
+&lt;/strong> — A MoE image-text-to-text model from thinkingmachines; Apache-2.0, 8-bit modelopt, endpoints-compatible.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano" target="_blank" rel="noopener noreferrer">CohereLabs/cohere-transcribe-2.0-nano&lt;/a>
+&lt;/strong> — CohereLabs&amp;rsquo; cohere-transcribe-2.0-nano, an ASR model with word timestamps and forced alignment; Apache-2.0, endpoints-compatible, and listed on the HF ASR leaderboard.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon&lt;/a>
+&lt;/strong> — Shannon is an AI pentester for web apps and APIs: it analyzes source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/vllm-sr/0.6.0.dev20261213214614/" target="_blank" rel="noopener noreferrer">vllm-sr 0.6.0.dev20261213214614&lt;/a>
+&lt;/strong> — vLLM Semantic Router, intelligent routing for Mixture-of-Models deployments.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/modcluster/0.2.1/" target="_blank" rel="noopener noreferrer">modcluster 0.2.1&lt;/a>
+&lt;/strong> — Specialist AI models for Python, with a hosted API, a local runtime, a CLI, and a local HTTP server.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/local-operator/0.123.5/" target="_blank" rel="noopener noreferrer">local-operator 0.123.5&lt;/a>
+&lt;/strong> — A team of proactive AI assistants that work together in the background to handle mundane tasks.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/easy-tpp/0.11.1/" target="_blank" rel="noopener noreferrer">easy-tpp 0.11.1&lt;/a>
+&lt;/strong> — An easy and flexible tool for neural temporal point process.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/decidio/0.27.4/" target="_blank" rel="noopener noreferrer">decidio 0.27.4&lt;/a>
+&lt;/strong> — A one-line approval gate for AI-agent actions: the agent suspends for human approval and resumes, sealing a portable Authority Receipt the customer owns; Decidio also gates + records.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/JuliusBrussee/caveman" target="_blank" rel="noopener noreferrer">JuliusBrussee/caveman&lt;/a>
+&lt;/strong> — A skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable (126,570 stars, 7,404 forks).&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>Want to chain a semantic router, specialist models, and an approval gate into a single local ML pipeline? Start by installing &lt;a href="https://pypi.org/project/modcluster/0.2.1/" target="_blank" rel="noopener noreferrer">modcluster 0.2.1&lt;/a>
+, which gives you a Python runtime, CLI, and local HTTP server for running specialist AI models without touching a cloud API. Point its HTTP endpoint at &lt;a href="https://pypi.org/project/vllm-sr/0.6.0.dev20261213214614/" target="_blank" rel="noopener noreferrer">vllm-sr 0.6.0.dev20261213214614&lt;/a>
+&amp;rsquo;s semantic router, and suddenly your inference requests get automatically dispatched to the right MoE expert based on intent, latency budget, or model size. Then wrap the whole loop with &lt;a href="https://pypi.org/project/decidio/0.27.4/" target="_blank" rel="noopener noreferrer">decidio 0.27.4&lt;/a>
+: every agent action that could modify state, expose data, or call an external service gets suspended for human approval, and once cleared, decidio seals a portable Authority Receipt that you own, audit, or revoke. The result is a locally controlled, routable, and accountable ML workflow that stays on your hardware, respects your compliance needs, and still feels like a single cohesive tool rather than a duct-taped stack of pip packages.&lt;/p></description></item><item><title>Tenkai Daily — December 12, 2026</title><link>https://tenkai.blog/posts/2026-12-12/</link><pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-12/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy" target="_blank" rel="noopener noreferrer">ideogram-ai/Ideogram-4.6-dev-Comfy&lt;/a>
  — A diffusion model repackaged as a single file for ComfyUI, bundling image-to-image, image editing, and text-to-image behind one node. The license is &amp;ldquo;other&amp;rdquo;, so check the terms before commercial use.&lt;/li>
