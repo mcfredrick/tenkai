@@ -1,46 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://huggingface.co/fishaudio/drama-3",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.299",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://pypi.org/project/doc-ai-slopcheck/1.2.0/",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://pypi.org/project/astscribe/0.12.0/",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://pypi.org/project/graph-knowledge-doc-parser/0.2.16/",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://pypi.org/project/claude-pc-control/0.7.2/",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://pypi.org/project/agent-intern/0.33.0/",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://pypi.org/project/gnosis-air/0.1.25/",
-      "date": "2026-10-14"
-    },
-    {
       "url": "https://github.com/xerj-org/xerj",
       "date": "2026-10-15"
     },
@@ -4691,6 +4651,66 @@
     {
       "url": "https://pypi.org/project/lodestar-sdk/0.3.3/",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/vllm-sr/0.6.0.dev20261213214614/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/modcluster/0.2.1/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/local-operator/0.123.5/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/easy-tpp/0.11.1/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/decidio/0.27.4/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/tabayyan/0.8.1/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/medlatents/0.2.0/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://pypi.org/project/squadron-ai/0.25.11/",
+      "date": "2026-12-13"
     }
   ]
 }
