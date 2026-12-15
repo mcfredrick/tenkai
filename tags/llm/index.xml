@@ -1,4 +1,36 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Llm on Tenkai</title><link>https://tenkai.blog/tags/llm/</link><description>Recent content in Llm on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/llm/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 13, 2026</title><link>https://tenkai.blog/posts/2026-12-13/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-13/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Llm on Tenkai</title><link>https://tenkai.blog/tags/llm/</link><description>Recent content in Llm on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/llm/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 15, 2026</title><link>https://tenkai.blog/posts/2026-12-15/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-15/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener noreferrer">deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;/a>
+&lt;/strong> — DeepSeek&amp;rsquo;s V4.1 Flash, with text-generation and image-text-to-text support, MIT license, eval results, and endpoints marked compatible for 8-bit/fp8 inference.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/Cloudflare/clef-2" target="_blank" rel="noopener noreferrer">Cloudflare/clef-2&lt;/a>
+&lt;/strong> — Cloudflare&amp;rsquo;s CLEF-2, a Qwen4 MoE-based multimodal model with structured output, decision-model support, custom code, and Apache 2.0.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/SteelmanLabs/Dexter-1-0.8B" target="_blank" rel="noopener noreferrer">SteelmanLabs/Dexter-1-0.8B&lt;/a>
+&lt;/strong> — Dexter 1.0.8B, a VLA/GUI-agent model for computer use, fine-tuned from Holo-3.1-0.8B, Apache 2.0.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai/openai-cookbook&lt;/a>
+&lt;/strong> — Examples and guides for using the OpenAI API.&lt;/li>
+&lt;/ul>
+&lt;h2 id="research-worth-reading">Research Worth Reading&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.17405" target="_blank" rel="noopener noreferrer">LLMs as Automated Trading Strategy Generators&lt;/a>
+&lt;/strong> — Turns large datasets into executable, explainable strategies; pure LLM prompting is brittle, opaque, and non-deterministic, so the paper pushes an agentic approach.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.17422" target="_blank" rel="noopener noreferrer">Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards&lt;/a>
+&lt;/strong> — A correct answer doesn&amp;rsquo;t mean the model can produce verifiable citations; the paper separates answer correctness from evidence provenance in a 2x2 controlled experiment.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.17425" target="_blank" rel="noopener noreferrer">Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports&lt;/a>
+&lt;/strong> — Before ML can identify physical relaxation dynamics from frequency response measurements, you have to separate intrinsic dissipation from boundary parasitics.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.17446" target="_blank" rel="noopener noreferrer">Proof-carrying hypothesis testing: certified statistical inference by AI&lt;/a>
+&lt;/strong> — Uses formalisation tech like Lean to confirm advanced mathematical proofs mechanically, with an application to certified statistical inference.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.17451" target="_blank" rel="noopener noreferrer">Learning Reusable Partial-Order Skills from Agent Traces&lt;/a>
+&lt;/strong> — Agent traces can encode alternative action orders, repetition, and repair; the paper&amp;rsquo;s RPOS model jointly infers skill boundaries and assignments.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.17452" target="_blank" rel="noopener noreferrer">Who Said What? Decomposing Modality Information in Multimodal Chain of Thought&lt;/a>
+&lt;/strong> — Unclear how MLLM internal reasoning relates to explicit chains of thought; the paper decomposes modality information to determine whether the reasoning holds up.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>The most useful lesson from &lt;a href="https://huggingface.co/Cloudflare/clef-2" target="_blank" rel="noopener noreferrer">Cloudflare/clef-2&lt;/a>
+ and &lt;a href="https://arxiv.org/abs/2612.17422" target="_blank" rel="noopener noreferrer">Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards&lt;/a>
+ is that a model can look correct while still failing the engineering requirement. CLEF-2 already exposes structured output, decision-model support, and custom code, so the practical move is to make those features carry the workflow: emit a machine-readable plan, attach each decision to its evidence, and keep the reasoning inspectable instead of hiding it in a prose answer. The RAG paper makes the same point from the evaluation side: answer correctness is not evidence provenance, so a benchmark score alone cannot certify that a claim is supported. For an engineer, that means treat correctness as a filter, not a pass condition; build a verification layer that checks citations, traces the decision path, and rejects outputs where the supporting evidence is missing or unverifiable. In short, use structured outputs to force provenance into the artifact, then gate release on that provenance rather than on the model&amp;rsquo;s confidence.&lt;/p></description></item><item><title>Tenkai Daily — December 13, 2026</title><link>https://tenkai.blog/posts/2026-12-13/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-13/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener noreferrer">ACE-Music/ACE-Music-V1-Flash&lt;/a>
 &lt;/strong> — A text-to-music model (base: Qwen3.5-2B) with a looped-transformer architecture; generates songs in en, zh, ja, ko, es, pt, fr, de, ru, and more.&lt;/li>
