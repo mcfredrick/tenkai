@@ -1,34 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-      "date": "2026-10-17"
-    },
-    {
-      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
-      "date": "2026-10-17"
-    },
-    {
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "date": "2026-10-17"
-    },
-    {
-      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
-      "date": "2026-10-17"
-    },
-    {
-      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "date": "2026-10-17"
-    },
-    {
-      "url": "https://huggingface.co/facebook/sam3",
-      "date": "2026-10-17"
-    },
-    {
-      "url": "https://huggingface.co/vllm-sr/d3",
-      "date": "2026-10-17"
-    },
-    {
       "url": "https://github.com/akitaonrails/ai-memory",
       "date": "2026-10-18"
     },
@@ -4591,6 +4563,122 @@
     {
       "url": "https://pypi.org/project/ms-fabric-mcp-server/0.9.0/",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/openai/plugins",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/tt-a1i/archify",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19048",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19057",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19067",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19157",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19200",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19228",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19234",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19275",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19276",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19277",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19294",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19310",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19368",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19084",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19087",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19091",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19098",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19174",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=45015230",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/sigoden/aichat/releases/tag/v0.30.0",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://pypi.org/project/teambot-ai/1.56.248/",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://pypi.org/project/probe-research/0.908.0/",
+      "date": "2026-12-16"
     }
   ]
 }
