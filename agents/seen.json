@@ -1,74 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/akitaonrails/ai-memory",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/Comfy-Org/ComfyUI",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.302",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.301",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.55.0",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/aaif-goose/goose/releases/tag/gdk-v0.1.0-alpha.12",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/continuedev/continue/releases/tag/v1.3.40-vscode",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.3.dev",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.2",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.2.dev",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.0.32",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.0.31",
-      "date": "2026-10-18"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.3",
-      "date": "2026-10-18"
-    },
-    {
       "url": "https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local",
       "date": "2026-10-19"
     },
@@ -4679,6 +4611,78 @@
     {
       "url": "https://pypi.org/project/probe-research/0.908.0/",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/rtk-ai/rtk",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25352",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25282",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25444",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25463",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25399",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "news.ycombinator.com/item?id=46220577",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/cline/cline/releases/tag/v4.1.29",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pypi.org/project/inferref/0.13.0/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.35.0.dev20261217/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pypi.org/project/gingugu/0.64.0/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pypi.org/project/codelens-terminal/0.4.0/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pypi.org/project/makotrace/0.4.1/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pypi.org/project/ci-doctorr/0.0.1b2/",
+      "date": "2026-12-17"
     }
   ]
 }
