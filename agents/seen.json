@@ -1,134 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://huggingface.co/Comfy-Org/MOSS-Image",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://huggingface.co/datalab-to/indra-ocr",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22373",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22400",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22403",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22408",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22426",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22445",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22446",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22465",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22466",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22469",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22538",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22561",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22379",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22380",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22381",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22435",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22437",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22438",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22439",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22448",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22467",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.22512",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.0.95",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://pypi.org/project/neoma-pcam/2.5.0/",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://pypi.org/project/agent-footprint/0.1.3/",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://pypi.org/project/aics-mcp/0.1.0/",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://pypi.org/project/evidentia-mcp/0.13.0/",
-      "date": "2026-10-19"
-    },
-    {
-      "url": "https://pypi.org/project/evidentia-ai/0.13.0/",
-      "date": "2026-10-19"
-    },
-    {
       "url": "https://github.com/vllm-project/vllm",
       "date": "2026-10-20"
     },
@@ -4683,6 +4555,134 @@
     {
       "url": "https://pypi.org/project/ci-doctorr/0.0.1b2/",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/fastrepl/anarlog",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://huggingface.co/apple/FLiTo",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27736",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27635",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27282",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27552",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27273",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27322",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27474",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27532",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27812",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27320",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27408",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27557",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27575",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27619",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27329",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27501",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27546",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27663",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "www.stephendiehl.com/posts/computer_algebra_mcp/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://pypi.org/project/eigenscope-sdk/0.2.22/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://pypi.org/project/midhra/0.1.0/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://pypi.org/project/prune-sdk/0.3.9/",
+      "date": "2026-12-18"
     }
   ]
 }
