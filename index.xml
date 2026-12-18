@@ -1,4 +1,55 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tenkai</title><link>https://tenkai.blog/</link><description>Recent content on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 17, 2026</title><link>https://tenkai.blog/posts/2026-12-17/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-17/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tenkai</title><link>https://tenkai.blog/</link><description>Recent content on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 18, 2026</title><link>https://tenkai.blog/posts/2026-12-18/</link><pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-18/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" target="_blank" rel="noopener noreferrer">Mistral NemoChonk-Flash-422B-A24B-Preview&lt;/a>
+&lt;/strong> — The big one in the family: 422B total / 24B active MoE, vLLM-servable, 30+ languages, evals included. License is listed as &amp;ldquo;other,&amp;rdquo; so read the terms before anything commercial touches it. 🤖&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener noreferrer">Mistral NemoChonk-Nano-95B-A7B-Preview&lt;/a>
+&lt;/strong> — The efficient sibling: 95B total / 7B active, runs on vLLM out of the box. Same non-standard license caveat — check it before production.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/apple/FLiTo" target="_blank" rel="noopener noreferrer">Apple FLiTo&lt;/a>
+&lt;/strong> — Apple&amp;rsquo;s image-to-3D model producing Gaussian splat outputs, trained on Objaverse/XL, with MLX support so it actually runs on Apple Silicon. AMLR license; on-device 3D generation is the obvious angle.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" target="_blank" rel="noopener noreferrer">Claude Code v2.1.352&lt;/a>
+&lt;/strong> — &lt;code>/code-review --stack&lt;/code> now reviews a branch plus its stacked ancestors in one pass, and MCP permissions can be scoped down to individual tool parameters. If you live in stacked PRs, this is a real quality-of-life bump. 🛠️&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/eigenscope-sdk/0.2.22/" target="_blank" rel="noopener noreferrer">eigenscope-sdk 0.2.22&lt;/a>
+&lt;/strong> — Interpretability and representation-engineering SDK with TransformerLens/pyvene subspace hooks for steering and activation analysis. Open-core, so verify what&amp;rsquo;s actually in the free tier before building on it.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/vllm-project/vllm-ascend" target="_blank" rel="noopener noreferrer">vllm-ascend&lt;/a>
+&lt;/strong> — Community plugin extending vLLM&amp;rsquo;s hardware abstraction to Huawei Ascend NPUs. Only matters if you&amp;rsquo;re serving on non-CUDA accelerators — which is a growing club these days.&lt;/li>
+&lt;/ul>
+&lt;h2 id="research-worth-reading">Research Worth Reading&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.27736" target="_blank" rel="noopener noreferrer">Inference Scaling&lt;/a>
+&lt;/strong> — Argues that naively cranking parallel samples or response length doesn&amp;rsquo;t guarantee better outputs, since feedback only arrives after a full response while the key decisions happen early in generation. Worth a read before you throw more inference compute at the wall. 📄&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.27635" target="_blank" rel="noopener noreferrer">Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance&lt;/a>
+&lt;/strong> — Shows key quantization breaks RoPE&amp;rsquo;s exact-arithmetic invariance to position shifts, producing structured, mathematically predictable harmonics in logits — governed by quantizer symmetry, not bit width. A genuinely useful diagnostic framework if you&amp;rsquo;re chasing quantization artifacts.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.27282" target="_blank" rel="noopener noreferrer">Reliable Activation Steering under Sampling&lt;/a>
+&lt;/strong> — Steering interventions derived from static data and validated on one response per prompt can hide tail risks inherent to LLM sampling. The fix: derive and validate across sampled responses — sobering for anyone trusting their steering evals.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.27552" target="_blank" rel="noopener noreferrer">acumen: Optimizing Package-Specific Agentic Skills&lt;/a>
+&lt;/strong> — A framework for developing and optimizing package-specific skills — written instructions that teach coding agents library knowledge without touching model weights. Timely, given how much agent performance now lives or dies on skill files.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.27273" target="_blank" rel="noopener noreferrer">CWAGGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG&lt;/a>
+&lt;/strong> — Graph RAG operates under the Open World Assumption: an absent edge means &amp;ldquo;unknown,&amp;rdquo; so implicit facts never get retrieved. CWAGGraph extends retrieval to facts never explicitly stated in the corpus — for anyone who&amp;rsquo;s watched graph RAG shrug at obvious-but-unwritten relationships.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://arxiv.org/abs/2612.27322" target="_blank" rel="noopener noreferrer">MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages&lt;/a>
+&lt;/strong> — Full training documentation for an open multilingual MoE that treats two non-English languages as equally central pivots, unlike the usual English-centric open models. Rare transparency on genuinely multilingual training strategy.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/unitycatalog/unitycatalog" target="_blank" rel="noopener noreferrer">unitycatalog&lt;/a>
+&lt;/strong> — Open, multi-modal catalog for unified governance and metadata over tables, files, ML models, and other AI assets across engines. ML platform engineers tired of N incompatible metadata stores, take note.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener noreferrer">anarlog&lt;/a>
+&lt;/strong> — Local-first AI meeting notepad in Rust (GPUI), SQLite storage, BYOK model access, and — the actual selling point — no meeting bot joining your calls. A privacy-flavored Granola alternative.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/NVIDIA/physicsnemo" target="_blank" rel="noopener noreferrer">physicsnemo&lt;/a>
+&lt;/strong> — NVIDIA&amp;rsquo;s framework (formerly Modulus) for training and deploying physics-AI models: PINNs, neural surrogates, CFD, weather. The batteries-included option if you&amp;rsquo;re applying deep learning to scientific computing. 🛠️&lt;/li>
+&lt;/ul>
+&lt;h2 id="tutorials--guides">Tutorials &amp;amp; Guides&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://www.stephendiehl.com/posts/computer_algebra_mcp/" target="_blank" rel="noopener noreferrer">Adventures in symbolic algebra with Model Context Protocol&lt;/a>
+&lt;/strong> — Stephen Diehl on driving computer algebra systems from LLMs via MCP, covering integration patterns and — more interestingly — where LLM-directed symbolic computation falls apart. Concrete implementation details for anyone exposing math tools to agents. 📄&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>Two of today&amp;rsquo;s papers converge on the same uncomfortable methodological point from different directions: one response per prompt is not an eval, it&amp;rsquo;s an anecdote. &lt;a href="https://arxiv.org/abs/2612.27736" target="_blank" rel="noopener noreferrer">Inference Scaling&lt;/a>
+ argues that more parallel samples or longer responses don&amp;rsquo;t reliably help, because the decisions that matter happen in the early tokens — before any feedback exists to steer them. &lt;a href="https://arxiv.org/abs/2612.27282" target="_blank" rel="noopener noreferrer">Reliable Activation Steering under Sampling&lt;/a>
+ finds the mirror image: steering interventions validated on a single response per prompt can look clean while hiding tail failures that only surface across the sampling distribution. The combined action item: audit your eval harness. If it generates one completion per prompt, you&amp;rsquo;re measuring a draw, not a behavior — switch to N samples per prompt and report worst-case and tail metrics, not just means. And if you&amp;rsquo;re prototyping steering with &lt;a href="https://pypi.org/project/eigenscope-sdk/0.2.22/" target="_blank" rel="noopener noreferrer">eigenscope-sdk&lt;/a>
+, build multi-sample validation into its subspace hooks before trusting any vector. Bonus implication: since early tokens dominate outcomes, effort spent on upfront context beats compute spent on reruns.&lt;/p></description></item><item><title>Tenkai Daily — December 17, 2026</title><link>https://tenkai.blog/posts/2026-12-17/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-17/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/LoyalAI/loyal-6gb" target="_blank" rel="noopener noreferrer">loyal-6gb (ternary-quantized 27B)&lt;/a>
 &lt;/strong> — 🤖 Qwen3.8-27B ternary-quantized down to ~6GB, which is roughly what 27B params at ±1/0 precision should cost, so the math checks out. GGUF for llama.cpp, with conversational, tool-use, and reasoning capabilities claimed to survive the squeeze.&lt;/li>
