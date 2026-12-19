@@ -1,62 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/vllm-project/vllm",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://github.com/heygen-com/hyperframes",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://github.com/blader/humanizer",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://huggingface.co/tencent/Hy-Memory-30B-A3B",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/kb-memory/2.1.0/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/parajax/0.4.2/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/parametrix/0.1.10/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/correspond/0.0.39/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/runledger-ai/0.7.0/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/mxm-scaffold/0.24.1.dev120485607/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://pypi.org/project/multicad-mcp-server/0.2.2/",
-      "date": "2026-10-20"
-    },
-    {
       "url": "https://github.com/asgeirtj/system_prompts_leaks",
       "date": "2026-10-21"
     },
@@ -4683,6 +4627,62 @@
     {
       "url": "https://pypi.org/project/prune-sdk/0.3.9/",
       "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/antirez/ds4",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://pypi.org/project/mapsql-mcp/0.2.2/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://pypi.org/project/car-runtime/0.79.0/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://pypi.org/project/irides-core/0.4.0/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://pypi.org/project/lens-check/0.1.0rc1/",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://pypi.org/project/caketool/2.2.0a1/",
+      "date": "2026-12-19"
     }
   ]
 }
