@@ -1,4 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Tenkai</title><link>https://tenkai.blog/posts/</link><description>Recent content in Posts on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 19, 2026</title><link>https://tenkai.blog/posts/2026-12-19/</link><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-19/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Tenkai</title><link>https://tenkai.blog/posts/</link><description>Recent content in Posts on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 20, 2026</title><link>https://tenkai.blog/posts/2026-12-20/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-20/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" target="_blank" rel="noopener noreferrer">NVIDIA Nemotron-Labs-Cascade-3-30B-A3B&lt;/a>
+&lt;/strong> — NVIDIA&amp;rsquo;s 30B-A3B mixture-of-experts reasoning model, finetuned from Nemotron-3-Nano-30B-A3B-Base-BF16, aimed at agentic coding and tool use with custom_code support; the listing is marked endpoints_compatible.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.351" target="_blank" rel="noopener noreferrer">anthropics/claude-code: v2.1.351&lt;/a>
+&lt;/strong> — Patch release with bug fixes and reliability improvements.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode" target="_blank" rel="noopener noreferrer">continuedev/continue: v2.0.0-vscode&lt;/a>
+&lt;/strong> — Maintenance release that bumps the VS Code extension target to vscode 2.0.0.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/continuedev/continue/releases/tag/v1.3.40-vscode" target="_blank" rel="noopener noreferrer">continuedev/continue: v1.3.40-vscode&lt;/a>
+&lt;/strong> — Pre-release of the Continue VS Code extension, with cleanup in preparation for the final release.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/Aider-AI/aider/releases/tag/v0.86.3.dev" target="_blank" rel="noopener noreferrer">paul-gauthier/aider: v0.86.3.dev&lt;/a>
+&lt;/strong> — Version set to 0.86.3.dev.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/Aider-AI/aider/releases/tag/v0.86.2" target="_blank" rel="noopener noreferrer">paul-gauthier/aider: v0.86.2&lt;/a>
+&lt;/strong> — Version bump to 0.86.2.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/Aider-AI/aider/releases/tag/v0.86.2.dev" target="_blank" rel="noopener noreferrer">paul-gauthier/aider: v0.86.2.dev&lt;/a>
+&lt;/strong> — Version set to 0.86.2.dev.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes&lt;/a>
+&lt;/strong> — Open-source AI video editor (~110k stars, ~10k forks) that lets you edit your own footage or create and remake videos via Claude Code, Codex, or the free Studio app; output is written as HTML and rendered to MP4. By HeyGen.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>The common thread between &lt;a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" target="_blank" rel="noopener noreferrer">NVIDIA Nemotron-Labs-Cascade-3-30B-A3B&lt;/a>
+ and &lt;a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes&lt;/a>
+ is an agentic pipeline that turns a small, tool-using model into a content-production loop. The Nemotron model is a 30B-A3B mixture-of-experts reasoning model with custom_code support and is marked endpoints_compatible, so it can serve as a local, budget-friendly endpoint for coding agents that need both reasoning and code execution. Hyperframes accepts that kind of agentic setup: it can edit your own footage or generate and remake videos when driven through Claude Code, Codex, or the free Studio app, and writes output as HTML that renders to MP4. An engineer could point a self-hosted Nemotron endpoint at a coding agent, have that agent drive Hyperframes to assemble raw footage into edited MP4s, and keep the whole loop local without per-video API fees. The &lt;a href="https://github.com/Aider-AI/aider" target="_blank" rel="noopener noreferrer">aider&lt;/a>
+ releases — v0.86.2, v0.86.2.dev, v0.86.3.dev — show the local coding-tool ecosystem is still moving fast, so pin versions when reproducing this setup.&lt;/p></description></item><item><title>Tenkai Daily — December 19, 2026</title><link>https://tenkai.blog/posts/2026-12-19/</link><pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-19/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>
 &lt;p>&lt;strong>&lt;a href="https://huggingface.co/fishaudio/realtime1-mini-thinker" target="_blank" rel="noopener noreferrer">fishaudio realtime1-mini-thinker full-duplex voice agent&lt;/a>
