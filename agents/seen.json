@@ -1,122 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://huggingface.co/mistralai/Timestral-209M",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26904",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26942",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26866",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26932",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26950",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26974",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27078",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26992",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26995",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27012",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26887",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26913",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26941",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26964",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26924",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26948",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27032",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26914",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26959",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26979",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.26999",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27000",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.306",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.305",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://pypi.org/project/langchain-webextract/0.1.0/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://pypi.org/project/webextract-sdk/0.1.0/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://pypi.org/project/trimitdown/0.3.0/",
-      "date": "2026-10-21"
-    },
-    {
       "url": "https://github.com/headroomlabs-ai/headroom",
       "date": "2026-10-22"
     },
@@ -4683,6 +4567,86 @@
     {
       "url": "https://pypi.org/project/caketool/2.2.0a1/",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/heygen-com/hyperframes",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/continuedev/continue/releases/tag/v1.3.40-vscode",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.3.dev",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.2",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.2.dev",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/arabic-pdf-rag/0.4.1/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/ai-io-guard/0.1.1/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.35.0.dev20261220/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/bf16-hermes-plugin/0.2.1/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/cloudfall/0.8.0rc135/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-server-mikrotik/0.38.0.0/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/dingslim/0.3.1/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/sqrypt-cyber-sdk/4.0.0rc1/",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://pypi.org/project/shipmill/0.358.0/",
+      "date": "2026-12-20"
     }
   ]
 }
