@@ -1,202 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://huggingface.co/RecursiveSI/flint",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://huggingface.co/lodestones/Kromoss",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.27028",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28637",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28707",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28703",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28714",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28770",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28779",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28784",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28788",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.307",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.4",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://pypi.org/project/torchada/0.1.102/",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://pypi.org/project/llmswitch-sdk/0.1.1/",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://pypi.org/project/bornsim/0.5.8/",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://huggingface.co/XHToken/Spark-X2.6-4B",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://huggingface.co/InternScience/Sage-A1.5",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28686",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28698",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28706",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28763",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28815",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28891",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28914",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28934",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30206",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.28909",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30215",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30220",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30223",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30228",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30231",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30280",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30284",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30291",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30292",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.30339",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://github.com/sigoden/aichat/releases/tag/v0.28.0",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://pypi.org/project/openvlclip/0.7.1/",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://pypi.org/project/llm-feature-gen/0.1.14/",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://pypi.org/project/ctxlen/2026.10.23.3/",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://pypi.org/project/smaulbrain-core/5.4.0/",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://pypi.org/project/crisp-nam/0.2.0/",
-      "date": "2026-10-23"
-    },
-    {
       "url": "https://github.com/aws/agent-toolkit-for-aws",
       "date": "2026-10-24"
     },
@@ -4647,6 +4451,194 @@
     {
       "url": "https://pypi.org/project/shipmill/0.358.0/",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/deepseek-ai/3FS",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/NVIDIA/garak",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/alibaba/open-code-review",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/MengTo/Skills",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/earendil-works/pi",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31364",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31382",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31466",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31511",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31537",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31555",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31562",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31608",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31618",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31632",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31696",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31704",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31742",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31380",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31430",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31462",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31470",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31494",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/cognitrix/0.7.33/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/aicontrib/0.3.0/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/superlocalmemory/4.2.46/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/agent-data-desk/0.1.0/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/ganymede-flow-cli/1.8.3/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/langchain-meko/0.1.0/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.35.0.dev20261222/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/cere/0.2.0/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/ganymede-flow/1.8.3/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/skywrights/0.77.0/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/a11y-toolkit/5.82.0/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://pypi.org/project/cconnect/2.6.0/",
+      "date": "2026-12-22"
     }
   ]
 }
