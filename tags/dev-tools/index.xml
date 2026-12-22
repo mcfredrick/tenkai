@@ -1,4 +1,55 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dev-Tools on Tenkai</title><link>https://tenkai.blog/tags/dev-tools/</link><description>Recent content in Dev-Tools on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/dev-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 20, 2026</title><link>https://tenkai.blog/posts/2026-12-20/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-20/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dev-Tools on Tenkai</title><link>https://tenkai.blog/tags/dev-tools/</link><description>Recent content in Dev-Tools on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/dev-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 22, 2026</title><link>https://tenkai.blog/posts/2026-12-22/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-22/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF" target="_blank" rel="noopener noreferrer">unsloth/Muse-Glimmer-1.5-30B-GGUF&lt;/a>
+ — GGUF build of Muse-Glimmer-1.5-30B (image-text-to-text, arXiv:2504.13181), quantized from meta-models/Muse-Glimmer-1.5-30B under Apache-2.0; endpoints-compatible.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF" target="_blank" rel="noopener noreferrer">AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF&lt;/a>
+ — Uncensored GGUF of the same Muse-Glimmer-1.5-30B base, adding imatrix, GSQ, RCO, mixed-precision, llama.cpp speculative-decoding, and dflash2 support; Apache-2.0.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/Sandflow/dust-research-v1-9b" target="_blank" rel="noopener noreferrer">Sandflow/dust-research-v1-9b&lt;/a>
+ — Dust research v1.9b: a Qwen3.5-9B finetune (arXiv:2612.20963) with image-text-to-text, image-to-3D, text-to-3D, 3D code-generation, and CAD support; CC BY-NC-4.0, endpoints-compatible.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF" target="_blank" rel="noopener noreferrer">unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF&lt;/a>
+ — GGUF of Mistral&amp;rsquo;s NemoChonk-Nano-95B-A7B-Preview with a broad set of language bindings; license &amp;ldquo;other&amp;rdquo;.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4" target="_blank" rel="noopener noreferrer">nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4&lt;/a>
+ — NVIDIA Nemotron-3.5 Decision 8B with NVFP4 and ModelOpt, deployable via vLLM/SGLang; classification and structured output, multilingual; openmdw-1.1.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat" target="_blank" rel="noopener noreferrer">GeneralReasoning/Relic-Y2K-20B-Chat&lt;/a>
+ — Relic Y2K-20B-Chat: a Qwen3-based point-in-time historical / Y2K forecasting chat model with custom_code support; Apache-2.0, text-generation-inference compatible.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">deepseek-ai/3FS&lt;/a>
+ — A distributed file system built for AI training and inference workloads.&lt;/li>
+&lt;li>&lt;a href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener noreferrer">NVIDIA/garak&lt;/a>
+ — The LLM vulnerability scanner.&lt;/li>
+&lt;/ul>
+&lt;h2 id="research-worth-reading">Research Worth Reading&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.31364" target="_blank" rel="noopener noreferrer">AI-resistance of materials science: the ch^ateau fort in the AI era&lt;/a>
+ — Argues AI has mostly accelerated screening in experimental sciences like materials science, despite strong results in abstract disciplines such as math.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.31382" target="_blank" rel="noopener noreferrer">Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review&lt;/a>
+ — Finds that AI-assisted peer review only helps if expert effort is applied to turn reviews into reliable decisions, and studies the resulting workload for Area Chairs.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.31466" target="_blank" rel="noopener noreferrer">AI Harms: Taxonomy, Dataset and Real-World Map&lt;/a>
+ — An attempt to map AI harms worldwide; notes existing resources rely on manual curation, focus on incidents rather than harms, and don&amp;rsquo;t systematically map them.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.31511" target="_blank" rel="noopener noreferrer">Directed open-endedness: a framework for inhabitable stories&lt;/a>
+ — Asks what it would take to live inside a story, free to be someone else somewhere else; observes that established storytelling media rest on an understood contract with the audience.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.31537" target="_blank" rel="noopener noreferrer">Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures&lt;/a>
+ — Targets the SBIRT framework&amp;rsquo;s bottleneck in clinical adoption (resource constraints, patient reluctance to disclose sensitive behavior) via a multi-agent virtual counselor with zero-retention architectures.&lt;/li>
+&lt;li>&lt;a href="https://arxiv.org/abs/2612.31555" target="_blank" rel="noopener noreferrer">Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures&lt;/a>
+ — Argues population-based MDD screening must balance sensitivity against specificity to avoid overwhelming clinical resources, and that existing pipelines rely on self-report without integrating neuroimaging.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">alibaba/open-code-review&lt;/a>
+ — Hybrid code review tool combining deterministic pipelines with an LLM Agent; precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp;amp; Anthropic compatible.&lt;/li>
+&lt;li>&lt;a href="https://github.com/MengTo/Skills" target="_blank" rel="noopener noreferrer">MengTo/Skills&lt;/a>
+ — Agent skills for designers and builders, usable with Codex, Claude, Cursor, and other AI coding agents.&lt;/li>
+&lt;li>&lt;a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">earendil-works/pi&lt;/a>
+ — AI agent toolkit with a unified LLM API, agent loop, TUI, and coding agent CLI.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>For a team that wants a private, multimodal chat model without a cloud vendor, grab the endpoints-compatible Muse-Glimmer-1.5-30B GGUF from &lt;a href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF" target="_blank" rel="noopener noreferrer">unsloth/Muse-Glimmer-1.5-30B-GGUF&lt;/a>
+, then consider the &lt;a href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF" target="_blank" rel="noopener noreferrer">AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF&lt;/a>
+ if you need extra runtime features. The unsloth build is a drop-in for OpenAI- and Anthropic-compatible clients, while the AtomicChat build adds imatrix, GSQ, RCO, mixed-precision, llama.cpp speculative-decoding, and dflash2 support, so it is the better base for local inference and fast iteration. Once the model is exposed through a compatible endpoint, pipe its output into &lt;a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">alibaba/open-code-review&lt;/a>
+: that tool combines deterministic pipelines with an LLM agent, gives precise line-level comments, and ships a multi-language ruleset for issues like NPE, thread-safety, XSS, and SQL injection. Concretely, download the GGUF, serve it with llama.cpp, point your coding agent at the endpoint, and run &lt;a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">alibaba/open-code-review&lt;/a>
+ on the resulting diffs. This gives you local model capability, speculative decoding where supported, and review coverage without renting an API. That combination is actionable for teams that need data boundaries and code-quality gates.&lt;/p></description></item><item><title>Tenkai Daily — December 20, 2026</title><link>https://tenkai.blog/posts/2026-12-20/</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-20/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" target="_blank" rel="noopener noreferrer">NVIDIA Nemotron-Labs-Cascade-3-30B-A3B&lt;/a>
 &lt;/strong> — NVIDIA&amp;rsquo;s 30B-A3B mixture-of-experts reasoning model, finetuned from Nemotron-3-Nano-30B-A3B-Base-BF16, aimed at agentic coding and tool use with custom_code support; the listing is marked endpoints_compatible.&lt;/li>
