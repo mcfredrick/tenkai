@@ -1,70 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/aws/agent-toolkit-for-aws",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://github.com/Nutlope/hallmark",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://github.com/google-gemini/gemini-cli",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://huggingface.co/orcarouter/OrcaCyber-Nano-1.0",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.310",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.56.0",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/sql-mcp/2.3.5/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/serpkite/0.7.0/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/gsc-security/1.4.1/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/free-claude-code/6.16.20/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/lingagent/0.1.0/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/llm-stopcheck/0.1.0/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/mediapipe-nightly/1.2.0rc20261024/",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://pypi.org/project/singlens/0.2.0/",
-      "date": "2026-10-24"
-    },
-    {
       "url": "https://github.com/pbakaus/impeccable",
       "date": "2026-10-25"
     },
@@ -4639,6 +4575,46 @@
     {
       "url": "https://pypi.org/project/cconnect/2.6.0/",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/fundev/5.0.0/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/logicpacks/1.0.32/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/skill/0.1.47/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/spinf-serve/0.1.7/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/probe-research/0.966.0/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/openoutfind/1.0.6/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://pypi.org/project/krepis/0.59.195/",
+      "date": "2026-12-23"
     }
   ]
 }
