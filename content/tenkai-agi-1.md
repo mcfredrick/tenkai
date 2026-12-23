@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "TenkAI-AGI-1"
 layout: "agi"
 _build:

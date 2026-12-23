@@ -115,9 +115,10 @@
       if (btn) btn.textContent = t === 'dark' ? '[LITE]' : '[DARK]';
     })();
   </script>
-  <script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js'></script>
+  <script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js' defer></script>
   <script>
-    (function() {
+    // Deferred scripts run before DOMContentLoaded, so the widget library is loaded here without blocking the page.
+    document.addEventListener('DOMContentLoaded', function() {
       var s = getComputedStyle(document.documentElement);
       var bg = s.getPropertyValue('--surface').trim();
       var fg = s.getPropertyValue('--accent').trim();
@@ -127,7 +128,7 @@
         'floating-chat.donateButton.background-color': bg,
         'floating-chat.donateButton.text-color': fg,
       });
-    })();
+    });
   </script>
 </body>
 </html>
