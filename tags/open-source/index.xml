@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open-Source on Tenkai</title><link>https://tenkai.blog/tags/open-source/</link><description>Recent content in Open-Source on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 22, 2026</title><link>https://tenkai.blog/posts/2026-12-22/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-22/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open-Source on Tenkai</title><link>https://tenkai.blog/tags/open-source/</link><description>Recent content in Open-Source on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 23, 2026</title><link>https://tenkai.blog/posts/2026-12-23/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-23/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF" target="_blank" rel="noopener noreferrer">ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF&lt;/a>
+&lt;/strong> — GGUF quantized build (GSQ + RCO, mixed precision) of the dense Muse-Glimmer 1.5 30B, image-text-to-text, conversational and imatrix. Apache-2.0, us region; method details in the arxiv links.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.357" target="_blank" rel="noopener noreferrer">anthropics/claude-code: v2.1.357&lt;/a>
+&lt;/strong> — Bug fixes and reliability improvements.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356" target="_blank" rel="noopener noreferrer">anthropics/claude-code: v2.1.356&lt;/a>
+&lt;/strong> — Bug fixes and reliability improvements. Same as v2.1.357, apparently.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/fundev/5.0.0/" target="_blank" rel="noopener noreferrer">fundev 5.0.0&lt;/a>
+&lt;/strong> — AI Coding Harness with a nine-stage engineering workflow, human approvals and quality gates.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/logicpacks/1.0.32/" target="_blank" rel="noopener noreferrer">logicpacks 1.0.32&lt;/a>
+&lt;/strong> — Skills, tools and compute for AI agents: packs your agent can run, keys it can use but never see, and a machine to run on. Free to start; CLI and keys are Apache-2.0.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/skill/0.1.47/" target="_blank" rel="noopener noreferrer">skill 0.1.47&lt;/a>
+&lt;/strong> — AI Agent Skill Search and Management.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/spinf-serve/0.1.7/" target="_blank" rel="noopener noreferrer">spinf-serve 0.1.7&lt;/a>
+&lt;/strong> — Bulk classification and decision inference on one GPU: the content is read once, every question about it scored in the same pass. One GPU, and it still finishes the whole job.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>If you&amp;rsquo;re paying for API calls on classification workloads, two patterns from today&amp;rsquo;s releases point the same way: &lt;a href="https://pypi.org/project/spinf-serve/0.1.7/" target="_blank" rel="noopener noreferrer">spinf-serve 0.1.7&lt;/a>
+ does bulk classification and decision inference on a single GPU by reading the content once and scoring every question in the same pass, and the &lt;a href="https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF" target="_blank" rel="noopener noreferrer">Muse-Glimmer 1.5 30B GGUF build&lt;/a>
+ (GSQ + RCO, mixed precision) lets you run a dense 30B image-text-to-text model locally under Apache-2.0. Pair that local model with an agent harness like &lt;a href="https://pypi.org/project/fundev/5.0.0/" target="_blank" rel="noopener noreferrer">fundev 5.0.0&lt;/a>
+, whose nine-stage engineering workflow with human approvals and quality gates gives you guardrails over long agent sessions. The actionable takeaway: stop re-embedding and re-scoring the same documents for every query — read once, score many — and use the quantized model plus a gated harness to move common agentic coding and classification work in-house. For any pipeline where the same corpus is queried repeatedly, that read-once pattern is the bigger win: one pass over the content, then every question about it answered from that pass.&lt;/p></description></item><item><title>Tenkai Daily — December 22, 2026</title><link>https://tenkai.blog/posts/2026-12-22/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-22/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;a href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF" target="_blank" rel="noopener noreferrer">unsloth/Muse-Glimmer-1.5-30B-GGUF&lt;/a>
  — GGUF build of Muse-Glimmer-1.5-30B (image-text-to-text, arXiv:2504.13181), quantized from meta-models/Muse-Glimmer-1.5-30B under Apache-2.0; endpoints-compatible.&lt;/li>
