@@ -1,54 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/pbakaus/impeccable",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://huggingface.co/unsloth/flint-GGUF",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.0.95",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://pypi.org/project/kieve-moe/0.1.0/",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://pypi.org/project/miniapp-scanner/0.7.0/",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://pypi.org/project/sunglasses/0.6.13/",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://pypi.org/project/mindroom/2026.10.514/",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://pypi.org/project/frontedge/0.1.0/",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://pypi.org/project/fintom8/0.1.39/",
-      "date": "2026-10-25"
-    },
-    {
       "url": "https://github.com/NVIDIA/SkillSpector",
       "date": "2026-10-26"
     },
@@ -4615,6 +4567,62 @@
     {
       "url": "https://pypi.org/project/krepis/0.59.195/",
       "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/BerriAI/litellm",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/pydantic/monty",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Thysrael/Horizon",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/tpu-inference/0.35.0.dev20261224/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/tg-signer-plus/1.0.200/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/runcell/0.2.12/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/smartlyq/0.1.127/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/modelpin/0.5.9/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/llm-sentinel-gateway/0.2.1/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://pypi.org/project/scorelock/0.1.0a1/",
+      "date": "2026-12-24"
     }
   ]
 }
