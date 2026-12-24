@@ -1,4 +1,35 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Tenkai</title><link>https://tenkai.blog/posts/</link><description>Recent content in Posts on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 23, 2026</title><link>https://tenkai.blog/posts/2026-12-23/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-23/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Tenkai</title><link>https://tenkai.blog/posts/</link><description>Recent content in Posts on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 24, 2026</title><link>https://tenkai.blog/posts/2026-12-24/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-24/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer">zai-org/GLM-5.4&lt;/a>
+&lt;/strong> — A transformers safetensors release with glm_loop text-generation and conversational support for English and Chinese, an arXiv paper (arxiv:2602.15763), and mxfp8 endpoint compatibility.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/jesdga/Mistral-5-Nano-Basalt" target="_blank" rel="noopener noreferrer">jesdga/Mistral-5-Nano-Basalt&lt;/a>
+&lt;/strong> — A Mistral 5 Nano MoE model based on NemoChonk-Nano-95B-A7B-Preview, with a quantized variant of the same base model also published.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/pydantic/monty" target="_blank" rel="noopener noreferrer">pydantic/monty&lt;/a>
+&lt;/strong> — A secure Python sandbox written in Rust, aimed at running code written by AI.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">Thysrael/Horizon&lt;/a>
+&lt;/strong> — 📡 Your own AI-powered news radar that generates daily briefings in English &amp;amp; Chinese.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358" target="_blank" rel="noopener noreferrer">anthropics/claude-code: v2.1.358&lt;/a>
+&lt;/strong> — Claude Code v2.1.358, whose notable change is improved Windows auto mode: it now checks an &lt;code>rm&lt;/code> in Git Bash whose target isn&amp;rsquo;t written out (e.g. &lt;code>cd out &amp;amp;&amp;amp; rm -rf *&lt;/code>) instead of asking or refusing.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9" target="_blank" rel="noopener noreferrer">sst/opencode: opencode-native 0.1.0-preview.9&lt;/a>
+&lt;/strong> — A new terminal client for OpenCode, written in Rust, that looks and works like the opencode TUI and uses the same server, which is included in the download; it&amp;rsquo;s a preview, run on Linux x64.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/tpu-inference/0.35.0.dev20261224/" target="_blank" rel="noopener noreferrer">tpu-inference 0.35.0.dev20261224&lt;/a>
+&lt;/strong> — A dev/pre-release version of tpu-inference on PyPI.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/tg-signer-plus/1.0.200/" target="_blank" rel="noopener noreferrer">tg-signer-plus 1.0.200&lt;/a>
+&lt;/strong> — Automated Telegram tasks: check-ins, sending messages, keyboard clicks, and AI replies.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">BerriAI/litellm&lt;/a>
+&lt;/strong> — An AI gateway with a Rust core and Python SDK that calls 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, load balancing, and logging, across Bedrock, Azure, OpenAI, Anthropic, VertexAI, vLLM, and Nvidia NIM.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>Engineers running heterogeneous model estates should stop wiring per-provider clients and start fronting everything through &lt;a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">BerriAI/litellm&lt;/a>
+. Point litellm at hosted APIs and at self-hosted endpoints running &lt;a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer">zai-org/GLM-5.4&lt;/a>
+ — its mxfp8 endpoint compatibility makes local deployment a config change instead of a new codebase — then give every deployment the same OpenAI-format surface, cost tracking, guardrails, and load balancing. The payoff is one SDK call site replacing per-vendor SDKs, with uniform budget alerts, and it removes the worst operational debt: models scattered across consoles, each with its own billing and failure modes. On the execution side, any code an agent produces from those models should run inside &lt;a href="https://github.com/pydantic/monty" target="_blank" rel="noopener noreferrer">pydantic/monty&lt;/a>
+, the Rust-based sandbox for running AI-written Python: mount the workspace, set resource limits, and let untrusted snippets die without touching the host. A concrete rollout: register GLM-5.4 (and the Mistral 5 Nano variants) as litellm providers, keep one client pinned to the OpenAI-compatible route, and wrap any exec step in monty. English and Chinese traffic then flows through the same gateway with the same controls, and per-model cost visibility arrives for the first time.&lt;/p></description></item><item><title>Tenkai Daily — December 23, 2026</title><link>https://tenkai.blog/posts/2026-12-23/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-23/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF" target="_blank" rel="noopener noreferrer">ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF&lt;/a>
 &lt;/strong> — GGUF quantized build (GSQ + RCO, mixed precision) of the dense Muse-Glimmer 1.5 30B, image-text-to-text, conversational and imatrix. Apache-2.0, us region; method details in the arxiv links.&lt;/li>
