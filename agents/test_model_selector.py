@@ -69,3 +69,24 @@ def test_pick_research_model_returns_largest_context():
 
 def test_pick_research_model_returns_fallback_when_no_models():
     assert pick_research_model([]) == FALLBACK_MODEL
+
+
+# --- build_candidate_list ---
+
+def _fake_free_models(monkeypatch, ids):
+    import model_selector
+    monkeypatch.setattr(model_selector, "fetch_free_models", lambda: [{"id": i} for i in ids])
+
+
+def test_candidate_list_puts_paid_fallback_last(monkeypatch):
+    from model_selector import build_candidate_list, PAID_FALLBACK_MODEL
+    monkeypatch.delenv("PAID_FALLBACK_MODEL", raising=False)
+    _fake_free_models(monkeypatch, ["a:free", "b:free"])
+    assert build_candidate_list("b:free", "key") == ["b:free", "a:free", PAID_FALLBACK_MODEL]
+
+
+def test_candidate_list_paid_fallback_can_be_turned_off(monkeypatch):
+    from model_selector import build_candidate_list
+    monkeypatch.setenv("PAID_FALLBACK_MODEL", "")
+    _fake_free_models(monkeypatch, ["a:free"])
+    assert build_candidate_list("a:free", "key") == ["a:free"]

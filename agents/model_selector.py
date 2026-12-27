@@ -10,6 +10,11 @@ import httpx
 
 FALLBACK_MODEL = "meta-llama/llama-3.3-70b-instruct:free"
 
+# Paid model tried last, only after every free model has failed (busy,
+# broken or rate-limited). Costs cents a month at one post a day. Set the
+# PAID_FALLBACK_MODEL environment variable to "" to turn it off.
+PAID_FALLBACK_MODEL = "deepseek/deepseek-chat"
+
 WRITING_QUALITY_TIERS = [
     "gemini-2",
     "deepseek-r1",
@@ -80,12 +85,14 @@ def build_candidate_list(preferred: str, api_key: str) -> list[str]:
 
     Preferred model is first. Then all currently available free models from
     OpenRouter (so fallbacks are never stale). The preferred model is not
-    repeated if it also appears in the live list.
+    repeated if it also appears in the live list. A paid fallback model goes
+    last, so it is only used when every free model fails.
     """
     live_ids = [m["id"] for m in fetch_free_models()]
+    paid = os.environ.get("PAID_FALLBACK_MODEL", PAID_FALLBACK_MODEL)
     seen: set[str] = set()
     candidates: list[str] = []
-    for m in [preferred] + live_ids:
+    for m in [preferred] + live_ids + ([paid] if paid else []):
         if m not in seen:
             seen.add(m)
             candidates.append(m)
