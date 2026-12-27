@@ -1,382 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://github.com/nightly-labs/openbot",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31789",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31808",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31810",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31846",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31882",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31916",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31918",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31937",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31971",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31985",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.32022",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.32026",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31681",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31683",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31684",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31685",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31686",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31687",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31723",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31820",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31821",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31833",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31840",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/github-v1.2.28",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://github.com/cline/cline/releases/tag/v4.1.26",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://pypi.org/project/vecturadb/1.0.0rc3.post1/",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://pypi.org/project/falaw/0.0.71/",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://pypi.org/project/autodebug/0.5.3/",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://pypi.org/project/fluxonet/0.1.0/",
-      "date": "2026-10-26"
-    },
-    {
-      "url": "https://huggingface.co/HuggingFaceBio/Carbon-X",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://huggingface.co/Comfy-Org/Fibo-2.0",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33103",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31721",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31728",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33138",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33178",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33267",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31733",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33245",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31768",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33277",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31722",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31726",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31718",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31778",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31786",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.31809",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33205",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.311",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.2.0",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://github.com/sigoden/aichat/releases/tag/v0.29.0",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://pypi.org/project/jaxonomy/3.5.0/",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://pypi.org/project/jorbit/1.7.2/",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://pypi.org/project/rishe/0.6.0/",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://pypi.org/project/llm-failover-chain/0.6.1/",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://pypi.org/project/h2ofm/0.43.1/",
-      "date": "2026-10-27"
-    },
-    {
-      "url": "https://github.com/expo/skills",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://github.com/makecindy/cindy",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://github.com/addyosmani/agent-skills",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://huggingface.co/baidu/Unlimited-OCR-2",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://huggingface.co/tencent/Hy-SimulMT-30B-A3B-FP8",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36146",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36298",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33215",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36077",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36169",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.36188",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33024",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33030",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33126",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33133",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33145",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33208",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33209",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33217",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33259",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.33285",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.312",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/data-science-ml-ai999x/1.0.2/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/sandboxer-sdk/0.1.3/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/whichllm/0.5.22/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/aroha/2.1.0/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/mirpy-lib/4.9.0/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/regnets/0.1.0/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/ifcfill/0.5.0/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/voicehook-agent/0.33.3/",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://pypi.org/project/poraque/26.10.9/",
-      "date": "2026-10-28"
-    },
-    {
       "url": "https://github.com/CopilotKit/OpenBot",
       "date": "2026-10-29"
     },
@@ -4623,6 +4247,102 @@
     {
       "url": "https://pypi.org/project/scorelock/0.1.0a1/",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/opendatalab/MinerU",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/openai/whisper",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/lusor-ai/lusor",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/snowllm/0.5.0.dev3/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/pytorch-minimize/0.2.0/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-cage/0.5.0/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/openai-oxide/0.18.0/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/sawmil/0.2.3/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/skill-lens-cli/0.4.0/",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://pypi.org/project/sunglasses/0.6.39/",
+      "date": "2026-12-27"
     }
   ]
 }
