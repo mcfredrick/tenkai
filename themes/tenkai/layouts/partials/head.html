@@ -1,7 +1,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
-<meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+{{- $isPost := and .IsPage (eq .Section "posts") -}}
+{{- $isRoundup := in (.Params.tags | default slice) "roundup" -}}
+{{- $title := printf "%s — %s" .Title .Site.Title -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s — %s" .Site.Title .Site.Params.description -}}
+{{- else if $isRoundup -}}
+  {{- $title = printf "%s — AI roundup, %s | %s" .Title (.Date.Format "Jan 2, 2006") .Site.Title -}}
+{{- else if $isPost -}}
+  {{- $summary := .Params.description | default "" -}}
+  {{- if hasPrefix $summary "Today: " -}}
+    {{- /* Search results cut titles around 60 characters, so keep the first item names and drop the rest. */ -}}
+    {{- $highlights := replaceRE `^Today: (.+?)( and more)?\.$` "$1" $summary | truncate 50 "…" | htmlUnescape | replaceRE `,…$` "…" -}}
+    {{- $title = printf "Tenkai Daily, %s: %s" (.Date.Format "Jan 2, 2006") $highlights -}}
+  {{- end -}}
+{{- else if .Params.seo_title -}}
+  {{- $title = printf "%s | %s" .Params.seo_title .Site.Title -}}
+{{- else if and (eq .Kind "section") (eq .Section "posts") -}}
+  {{- $title = printf "Archive: every Tenkai Daily AI news post | %s" .Site.Title -}}
+{{- else if in (slice "term" "taxonomy") .Kind -}}
+  {{- $title = printf "%s | %s" .Title .Site.Title -}}
+{{- end -}}
+{{- $description := .Params.description | default .Site.Params.description -}}
+{{- if and (eq .Kind "section") (eq .Section "posts") -}}
+  {{- $description = "Every Tenkai Daily post and weekly roundup, newest first: AI model releases, open-source tools and research papers for engineers." -}}
+{{- end -}}
+{{- if $isRoundup -}}
+  {{- $description = printf "%s A weekly Tenkai roundup of tools and projects for AI engineers." $description -}}
+{{- else if $isPost -}}
+  {{- $description = printf "%s Daily AI model releases, open-source tools and research papers for engineers." $description -}}
+{{- end -}}
+{{- $image := "og-image.png" | absURL -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+{{- if ne .Kind "404" }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- end }}
+{{- if or .Params.noindex (eq .Kind "404") }}
+<meta name="robots" content="noindex">
+{{- end }}
+{{- with .Site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ if $isPost }}article{{ else }}website{{ end }}">
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ .Site.Title }}: {{ .Site.Params.description }}">
+{{- if $isPost }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $image }}">
+{{- $publisher := dict "@type" "Organization" "name" .Site.Title "url" .Site.Home.Permalink -}}
+{{- if .IsHome }}
+{{- $site := dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.Home.Permalink "description" .Site.Params.description "inLanguage" .Site.LanguageCode "publisher" $publisher }}
+<script type="application/ld+json">{{ $site | jsonify | safeJS }}</script>
+{{- else if $isPost }}
+{{- $post := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" $description "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "mainEntityOfPage" .Permalink "url" .Permalink "image" $image "inLanguage" .Site.LanguageCode "author" $publisher "publisher" $publisher "keywords" (delimit (.Params.tags | default slice) ", ") }}
+<script type="application/ld+json">{{ $post | jsonify | safeJS }}</script>
+{{- end }}
 <link rel="stylesheet" href="{{ "style.css" | relURL }}">
 <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | absURL }}">
 <!-- Privacy-friendly analytics by Plausible -->

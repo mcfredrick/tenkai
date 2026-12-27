@@ -1,5 +1,7 @@
 ---
 title: "MCP Plugin"
+seo_title: "Tenkai MCP server: search AI dev news from your coding assistant"
+description: "Install tenkai-mcp to search Tenkai Daily's open-source releases, papers and tools from Claude Code, Claude Desktop, Cursor or Windsurf."
 _build:
   list: never
 ---
