@@ -1,4 +1,53 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI dev tools and MCP servers on Tenkai</title><link>https://tenkai.blog/tags/dev-tools/</link><description>Recent content in AI dev tools and MCP servers on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/dev-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 24, 2026</title><link>https://tenkai.blog/posts/2026-12-24/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-24/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI dev tools and MCP servers on Tenkai</title><link>https://tenkai.blog/tags/dev-tools/</link><description>Recent content in AI dev tools and MCP servers on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/dev-tools/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 27, 2026</title><link>https://tenkai.blog/posts/2026-12-27/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-27/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener noreferrer">FermionResearch/Neutrino-2&lt;/a>
+ — A reasoning-focused text-generation model with quantized variants built on Inkling-2-Mini, tagged for local/edge agents and multilingual chat (en, zh, de, es, fr, ja, ru, and more).&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener noreferrer">inclusionAI/Ling-3.3-flash&lt;/a>
+ — A custom-code mixture-of-experts vision-language model that converts images to text, MIT-licensed, English/Chinese, run in fp8.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener noreferrer">tencent/Hy4.1-flash&lt;/a>
+ — Tencent&amp;rsquo;s Hunyuan Hy4.1-flash: a MoE multimodal instruct model for text and image tasks, with endpoint compatibility.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank" rel="noopener noreferrer">TelegramMessenger/TinyASR&lt;/a>
+ — An int4-quantized, on-device streaming ASR using the Zipformer architecture, multilingual.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" target="_blank" rel="noopener noreferrer">nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF&lt;/a>
+ — NVIDIA&amp;rsquo;s Nemotron-Labs Dory2.0 4B in GGUF format for llama.cpp, text-generation/conversational, endpoint compatible, with Nemotron dataset references.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/neuphonic/neutts-mini-1" target="_blank" rel="noopener noreferrer">neuphonic/neutts-mini-1&lt;/a>
+ — A GGUF speech model with multilingual support and voice cloning, on-device text-to-speech.&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/cheaper-inference/OmniRoute" target="_blank" rel="noopener noreferrer">OmniRoute&lt;/a>
+ — An OpenAI-compatible gateway aggregating 541 providers (78 with free access, 311 free models, ~11.8B free tokens/month) with smart routing, quota-aware fallback, caching, token compression, and encrypted keys; MIT-licensed and works with Claude Code, Codex, Cursor, Cline, and Copilot.&lt;/li>
+&lt;li>&lt;a href="https://pypi.org/project/snowllm/0.5.0.dev3/" target="_blank" rel="noopener noreferrer">snowllm 0.5.0.dev3&lt;/a>
+ — A dev release adding hand-written HIP kernels for LLM inference on AMD Strix Halo (Ryzen AI Max) APUs, targeting AMD integrated GPU performance via custom compute kernels rather than generic ROCm paths.&lt;/li>
+&lt;li>&lt;a href="https://pypi.org/project/pytorch-minimize/0.2.0/" target="_blank" rel="noopener noreferrer">pytorch-minimize 0.2.0&lt;/a>
+ — A PyTorch library implementing Newton and Quasi-Newton second-order optimization methods.&lt;/li>
+&lt;li>&lt;a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0" target="_blank" rel="noopener noreferrer">modelcontextprotocol/servers: v2.10.0&lt;/a>
+ — The MCP servers release v2.10.0, with package updates (e.g., @modelcontextprotocol/server-everything 2.5.1 published to npm).&lt;/li>
+&lt;li>&lt;a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10" target="_blank" rel="noopener noreferrer">sst/opencode: opencode-native 0.1.0-preview.10&lt;/a>
+ — A Rust terminal client for OpenCode (opencode-native 0.1.0-preview.10), preview, that looks and works like the opencode TUI via the same server.&lt;/li>
+&lt;li>&lt;a href="https://pypi.org/project/mcp-cage/0.5.0/" target="_blank" rel="noopener noreferrer">mcp-cage 0.5.0&lt;/a>
+ — A zero-code wire and native-hook security firewall for AI coding agents (Claude Code, Cursor, Codex, Gemini CLI, MCP servers), combining Gitleaks-style secret scanning with Little Snitch-style connection monitoring.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">MinerU&lt;/a>
+ — An open-source document parser turning PDFs and Office files into LLM-ready markdown/JSON, useful as preprocessing for RAG and agent pipelines.&lt;/li>
+&lt;li>&lt;a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreferrer">Whisper&lt;/a>
+ — OpenAI&amp;rsquo;s Whisper, robust ASR trained on ~680,000 hours of multilingual web audio via weak supervision; ships weights and code for zero-shot transcription and translation.&lt;/li>
+&lt;li>&lt;a href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener noreferrer">headroom&lt;/a>
+ — Pre-LLM compression of tool outputs, logs, files, and RAG chunks: 20% fewer tokens for coding agents, 60-95% fewer for JSON, with the same answers; available as a library, proxy, and MCP server.&lt;/li>
+&lt;li>&lt;a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener noreferrer">Moltskin-Browser&lt;/a>
+ — An anti-detect Chromium browser runtime for AI agents with isolated profiles, per-profile proxies, and fingerprint spoofing; integrates with Claude, GPT/Codex, Antigravity, and MCP.&lt;/li>
+&lt;li>&lt;a href="https://github.com/asgeirtj/system_prompts_leaks" target="_blank" rel="noopener noreferrer">system_prompts_leaks&lt;/a>
+ — A daily-updated archive of leaked system prompts for major chatbots and coding agents (ChatGPT, Claude, Gemini, Claude Code, Codex, and 30+ others), every version since May 2025.&lt;/li>
+&lt;li>&lt;a href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener noreferrer">lusor&lt;/a>
+ — A platform to deploy real iPhones and Android devices in the cloud at scale, giving AI agents real-device infrastructure for mobile.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>Three releases this week snap together into a fully offline voice agent: &lt;a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank" rel="noopener noreferrer">TelegramMessenger/TinyASR&lt;/a>
+ for int4 streaming speech-to-text on-device, &lt;a href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener noreferrer">FermionResearch/Neutrino-2&lt;/a>
+ as the quantized reasoning brain tagged explicitly for local/edge agents, and &lt;a href="https://huggingface.co/neuphonic/neutts-mini-1" target="_blank" rel="noopener noreferrer">neuphonic/neutts-mini-1&lt;/a>
+ for GGUF text-to-speech with voice cloning. That&amp;rsquo;s speech-in → reasoning → speech-out with zero cloud calls, and the multilingual coverage overlaps across all three (en/zh/de/es/fr/ja/ru), so one pipeline covers most markets without per-locale vendors. Prototyping is cheap tonight: quantized runtimes fit a 16GB laptop, no GPU required. The honest caveats — streaming Zipformer word error rate and voice-cloning fidelity will decide whether this ships or stays a demo, and none of it is drop-in. You&amp;rsquo;re writing glue for audio capture, VAD, and turn-taking regardless of model choice. But the pieces finally exist at sizes that fit consumer hardware, which is the difference between a research project and an afternoon.&lt;/p></description></item><item><title>Tenkai Daily — December 24, 2026</title><link>https://tenkai.blog/posts/2026-12-24/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-24/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;strong>&lt;a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer">zai-org/GLM-5.4&lt;/a>
 &lt;/strong> — A transformers safetensors release with glm_loop text-generation and conversational support for English and Chinese, an arXiv paper (arxiv:2602.15763), and mxfp8 endpoint compatibility.&lt;/li>
