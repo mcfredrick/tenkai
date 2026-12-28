@@ -58,7 +58,36 @@
  &lt;/tbody>
 &lt;/table>
 &lt;h2 id="opencode">OpenCode&lt;/h2>
-&lt;p>OpenCode calls itself &amp;ldquo;the open source AI coding agent&amp;rdquo;. It installs through a script, npm, Homebrew, pacman, mise or Nix, and there is a beta desktop app. Two built-in agents sit a &lt;code>Tab&lt;/code> key apart: &lt;strong>build&lt;/strong>, the default full-access agent, and &lt;strong>plan&lt;/strong>, which denies file edits by default and asks before running shell commands. That split is useful when you are exploring an unfamiliar codebase before letting anything change it.&lt;/p></description></item><item><title>Tenkai Daily — December 27, 2026</title><link>https://tenkai.blog/posts/2026-12-27/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-27/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;p>OpenCode calls itself &amp;ldquo;the open source AI coding agent&amp;rdquo;. It installs through a script, npm, Homebrew, pacman, mise or Nix, and there is a beta desktop app. Two built-in agents sit a &lt;code>Tab&lt;/code> key apart: &lt;strong>build&lt;/strong>, the default full-access agent, and &lt;strong>plan&lt;/strong>, which denies file edits by default and asks before running shell commands. That split is useful when you are exploring an unfamiliar codebase before letting anything change it.&lt;/p></description></item><item><title>Tenkai Daily — December 28, 2026</title><link>https://tenkai.blog/posts/2026-12-28/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-28/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF" target="_blank" rel="noopener noreferrer">NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF&lt;/a>
+&lt;/strong> — GGUF GSQ/RCO quantized mixed-precision MoE build of the Mistral-based NemoChonk Nano 95B A7B, with image-text-to-text support and base-model references. 🤖&lt;/li>
+&lt;/ul>
+&lt;h2 id="open-source-releases">Open Source Releases&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/x-verba/0.9.2/" target="_blank" rel="noopener noreferrer">x-verba 0.9.2&lt;/a>
+&lt;/strong> — Shows your AI agent what it can do, which checks are in front, and how to add one.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/enclave42/0.1.3/" target="_blank" rel="noopener noreferrer">enclave42 0.1.3&lt;/a>
+&lt;/strong> — Python client for enclave42, including the Confidential inference facade.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/zytto/0.3.0b33/" target="_blank" rel="noopener noreferrer">zytto 0.3.0b33&lt;/a>
+&lt;/strong> — Masks private data on your computer before Claude Code, Antigravity CLI, or Codex CLI sends it to the AI; works on Linux, macOS, and Windows.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/ai-visibility-geo-audit/0.1.1/" target="_blank" rel="noopener noreferrer">ai-visibility-geo-audit 0.1.1&lt;/a>
+&lt;/strong> — Open-source 6-engine GEO/AI Visibility audit MCP server, CLI, and Agent Skill; $0.00125 per answer vs $0.195 per 40-row audit, with Named vs Named First scoring, competitor dominance, and exact citation URL leaderboard.&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://pypi.org/project/ryucad/0.13.3/" target="_blank" rel="noopener noreferrer">ryucad 0.13.3&lt;/a>
+&lt;/strong> — Official Python client for ryucad, CAD built for AI agents to drive.&lt;/li>
+&lt;/ul>
+&lt;h2 id="ai-dev-tools">AI Dev Tools&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer">agent-wechat&lt;/a>
+&lt;/strong> — Open-source WeChat client alternative for desktop, CLI, API, and AI agents (OpenClaw).&lt;/li>
+&lt;li>&lt;strong>&lt;a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">agent-skills&lt;/a>
+&lt;/strong> — Production-grade engineering skills for AI coding agents; ~127k stars, ~13k forks, with topics spanning agent-skills, antigravity, claude-code, codex, and cursor.&lt;/li>
+&lt;/ul>
+&lt;h2 id="todays-synthesis">Today&amp;rsquo;s Synthesis&lt;/h2>
+&lt;p>If you&amp;rsquo;re driving CAD from an agent, the cleanest pairing this week is &lt;a href="https://pypi.org/project/ryucad/0.13.3/" target="_blank" rel="noopener noreferrer">ryucad&lt;/a>
+ with &lt;a href="https://pypi.org/project/enclave42/0.1.3/" target="_blank" rel="noopener noreferrer">enclave42&lt;/a>
+: ryucad is CAD built for AI agents and ships an official Python client, so your agent can invoke CAD operations programmatically, while enclave42 exposes a Confidential inference facade to run the model side without sending data to a public cloud. Wire the ryucad Python client to enclave42&amp;rsquo;s facade, point the agent&amp;rsquo;s tool calls at the confidential backend, and you get agent-driven CAD with data kept local — no need to stand up your own inference endpoint. The payoff is that the agent never leaves the loop: it drives CAD through the ryucad client, the heavy model inference goes through enclave42&amp;rsquo;s confidential facade, and private data stays on your machine. If you want to check whether that setup actually moves the needle on AI visibility, &lt;a href="https://pypi.org/project/ai-visibility-geo-audit/0.1.1/" target="_blank" rel="noopener noreferrer">ai-visibility-geo-audit&lt;/a>
+ gives you a cheap per-answer way to measure visibility, competitor dominance, and citation URLs before and after.&lt;/p></description></item><item><title>Tenkai Daily — December 27, 2026</title><link>https://tenkai.blog/posts/2026-12-27/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-27/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;a href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener noreferrer">FermionResearch/Neutrino-2&lt;/a>
  — A reasoning-focused text-generation model with quantized variants built on Inkling-2-Mini, tagged for local/edge agents and multilingual chat (en, zh, de, es, fr, ja, ru, and more).&lt;/li>
