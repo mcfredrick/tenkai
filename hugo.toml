@@ -14,6 +14,7 @@ paginate = 20
 [params]
   description = "Daily AI development news for engineers"
   author = "Tenkai Bot"
+  googleSiteVerification = "bGMK70ouFAF-9G2MfaWx4Qg7XuRQvmVhL7Mx0DM2Js0"
 
 [markup]
   [markup.highlight]
