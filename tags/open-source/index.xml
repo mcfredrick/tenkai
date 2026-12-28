@@ -1,4 +1,64 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open-source AI news on Tenkai</title><link>https://tenkai.blog/tags/open-source/</link><description>Recent content in Open-source AI news on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><item><title>Tenkai Daily — December 27, 2026</title><link>https://tenkai.blog/posts/2026-12-27/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-27/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open-source AI news on Tenkai</title><link>https://tenkai.blog/tags/open-source/</link><description>Recent content in Open-source AI news on Tenkai</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://tenkai.blog/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><item><title>OpenCode vs Aider vs Goose: choosing an open-source terminal coding agent</title><link>https://tenkai.blog/guides/opencode-vs-aider-vs-goose/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/guides/opencode-vs-aider-vs-goose/</guid><description>&lt;p>You want an AI coding agent that runs in your terminal, is open source, and can point at either a hosted model or one on your own machine. Three names keep coming up in Tenkai&amp;rsquo;s daily coverage: OpenCode, Aider and goose. They solve overlapping problems in quite different ways. This guide sets out the differences that decide which one fits, using only what each project says about itself.&lt;/p>
+&lt;h2 id="the-short-answer">The short answer&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Pick Aider&lt;/strong> if you want a pair programmer that edits files in your git repo and commits each change, so you can review and undo with the git tools you already use.&lt;/li>
+&lt;li>&lt;strong>Pick OpenCode&lt;/strong> if you want a full terminal UI with a read-only planning mode next to a build mode, plus easy local models through Ollama or LM Studio.&lt;/li>
+&lt;li>&lt;strong>Pick goose&lt;/strong> if you want a general-purpose agent (coding and beyond) with a desktop app and CLI, MCP tools, and the option to embed it in your own app.&lt;/li>
+&lt;/ul>
+&lt;h2 id="side-by-side">Side by side&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>&lt;/th>
+ &lt;th>OpenCode&lt;/th>
+ &lt;th>Aider&lt;/th>
+ &lt;th>goose&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Repo&lt;/td>
+ &lt;td>&lt;a href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener noreferrer">anomalyco/opencode&lt;/a>
+&lt;/td>
+ &lt;td>&lt;a href="https://github.com/Aider-AI/aider" target="_blank" rel="noopener noreferrer">Aider-AI/aider&lt;/a>
+&lt;/td>
+ &lt;td>&lt;a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreferrer">aaif-goose/goose&lt;/a>
+&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Licence&lt;/td>
+ &lt;td>MIT&lt;/td>
+ &lt;td>Apache 2.0&lt;/td>
+ &lt;td>Apache 2.0&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Interfaces&lt;/td>
+ &lt;td>Terminal UI, desktop app (beta)&lt;/td>
+ &lt;td>Terminal, plus &amp;ldquo;watch&amp;rdquo; mode from your editor&lt;/td>
+ &lt;td>Desktop app (macOS, Linux, Windows) and CLI&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Local models&lt;/td>
+ &lt;td>Ollama and LM Studio discovered automatically&lt;/td>
+ &lt;td>&amp;ldquo;almost any LLM, including local models&amp;rdquo;&lt;/td>
+ &lt;td>Loads supported local models in-process, no separate server&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>MCP&lt;/td>
+ &lt;td>Yes, configurable MCP servers&lt;/td>
+ &lt;td>Not listed in the README&lt;/td>
+ &lt;td>Yes, tools and data through MCP&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Git&lt;/td>
+ &lt;td>Not its focus&lt;/td>
+ &lt;td>Commits every change with a message&lt;/td>
+ &lt;td>Not its focus&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="opencode">OpenCode&lt;/h2>
+&lt;p>OpenCode calls itself &amp;ldquo;the open source AI coding agent&amp;rdquo;. It installs through a script, npm, Homebrew, pacman, mise or Nix, and there is a beta desktop app. Two built-in agents sit a &lt;code>Tab&lt;/code> key apart: &lt;strong>build&lt;/strong>, the default full-access agent, and &lt;strong>plan&lt;/strong>, which denies file edits by default and asks before running shell commands. That split is useful when you are exploring an unfamiliar codebase before letting anything change it.&lt;/p></description></item><item><title>Tenkai Daily — December 27, 2026</title><link>https://tenkai.blog/posts/2026-12-27/</link><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate><guid>https://tenkai.blog/posts/2026-12-27/</guid><description>&lt;h2 id="model-releases">Model Releases&lt;/h2>
 &lt;ul>
 &lt;li>&lt;a href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener noreferrer">FermionResearch/Neutrino-2&lt;/a>
  — A reasoning-focused text-generation model with quantized variants built on Inkling-2-Mini, tagged for local/edge agents and multilingual chat (en, zh, de, es, fr, ja, ru, and more).&lt;/li>
