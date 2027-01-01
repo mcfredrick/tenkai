@@ -1,114 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40700",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40732",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40736",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40740",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40757",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40857",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40858",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40871",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40901",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40914",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40934",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40726",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40747",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40847",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40943",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40974",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.41147",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/langchain-sealkeeper/0.1.0/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/agentic-windows-mcp/0.8.12/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/pyodide-mkdocs-theme/5.7.2/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/dag-ml-data/0.2.15/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/z-vision-generator/0.14.0b4/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/foundry-agent-buyer/1.0.0/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/sequifier/3.1.2.0/",
-      "date": "2026-11-02"
-    },
-    {
-      "url": "https://pypi.org/project/aipass/2.8.34/",
-      "date": "2026-11-02"
-    },
-    {
       "url": "https://github.com/JustVugg/colibri",
       "date": "2026-11-03"
     },
@@ -4323,6 +4215,54 @@
     {
       "url": "https://pypi.org/project/dicom-docs-mcp/0.1.1/",
       "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/t8y2/motty",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/DavidHDev/react-bits",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/farion1231/cc-switch",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/itzma/0.8.0/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-memory-service-lite/15.0.0/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/mcp-memory-service/15.0.0/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/openassureai/2.0.0rc23/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/dyf/0.20.0/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/glfm/3.0.1/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://pypi.org/project/guardscan-cli/1.4.0rc1/",
+      "date": "2027-01-01"
     }
   ]
 }
