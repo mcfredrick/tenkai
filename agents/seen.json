@@ -1,86 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://github.com/JustVugg/colibri",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40798",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40906",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40917",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40927",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40938",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40939",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40940",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40946",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.40959",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/hnsw-lite-lib/0.4.0/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/omniverse-mcp/0.5.1/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/an/0.1.376/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/anti-rea/0.1.32/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/minimalai-mcp/0.23.0/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/use-agent-os/2026.11.3.post2/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/neuralk-oss/0.2.3/",
-      "date": "2026-11-03"
-    },
-    {
-      "url": "https://pypi.org/project/wisdom-core/0.8.0/",
-      "date": "2026-11-03"
-    },
-    {
       "url": "https://github.com/NVIDIA/auto-ontology",
       "date": "2026-11-04"
     },
@@ -4263,6 +4183,70 @@
     {
       "url": "https://pypi.org/project/guardscan-cli/1.4.0rc1/",
       "date": "2027-01-01"
+    },
+    {
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49216",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49335",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49353",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49391",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49257",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49305",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49363",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://pypi.org/project/guards-md/1.7.0/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://pypi.org/project/athenaeum-witness/0.3.0/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://pypi.org/project/steerguard/1.0.0/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://pypi.org/project/compkeeper/0.7.0/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://pypi.org/project/krepis/0.59.518/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://pypi.org/project/casanovo/5.3.0/",
+      "date": "2027-01-02"
     }
   ]
 }
